@@ -1,0 +1,97 @@
+{
+  "case_id": "case_471",
+  "started_at": "2026-12-13T11:24:35.304244+00:00",
+  "request": {
+    "campaign_id": "campaign_07",
+    "as_of": "2026-05-16",
+    "budget_usd": "150",
+    "objective": "cost_per_outcome",
+    "success_event": "retained_eligible_stack_case_order",
+    "secondary_metric": "eligible_case_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "steps": [
+    {
+      "ts": "2026-12-13T11:24:35.304443+00:00",
+      "module": "evidence_retriever",
+      "action": "retrieve",
+      "detail": {
+        "n_scopes": 2,
+        "n_pairs": 3,
+        "n_comparisons": 1
+      }
+    },
+    {
+      "ts": "2026-12-13T11:24:35.307313+00:00",
+      "module": "creative_analyzer",
+      "action": "analyze",
+      "detail": {
+        "n_inspections": 3,
+        "n_visual_assets": 17,
+        "visual_statuses": [
+          "unavailable",
+          "unavailable",
+          "unavailable",
+          "unavailable",
+          "unavailable",
+          "unavailable",
+          "unavailable",
+          "unavailable",
+          "unavailable",
+          "unavailable",
+          "unavailable",
+          "unavailable",
+          "unavailable",
+          "unavailable",
+          "unavailable",
+          "unavailable",
+          "unavailable"
+        ],
+        "n_recommendations": 17
+      }
+    },
+    {
+      "ts": "2026-12-13T11:24:35.307432+00:00",
+      "module": "comparison_engine",
+      "action": "compare",
+      "detail": {
+        "n": 2,
+        "analyzed": 1,
+        "proposed": 1
+      }
+    },
+    {
+      "ts": "2026-12-13T11:24:35.307461+00:00",
+      "module": "budget_validator",
+      "action": "validate",
+      "detail": {
+        "spent": 150.0,
+        "unallocated": 0.0,
+        "issues": []
+      }
+    },
+    {
+      "ts": "2026-12-13T11:24:35.307560+00:00",
+      "module": "decision_engine",
+      "action": "decide",
+      "detail": {
+        "n_alloc": 1,
+        "unallocated": 0,
+        "llm": false
+      }
+    }
+  ],
+  "model_calls": [],
+  "errors": [],
+  "fallbacks": [],
+  "finished_at": "2026-12-13T11:24:35.307566+00:00",
+  "result_summary": {
+    "n_allocations": 1,
+    "unallocated_budget_usd": 0,
+    "n_metrics": 3,
+    "n_creatives": 17,
+    "n_comparisons": 2,
+    "n_evidence": 16
+  }
+}

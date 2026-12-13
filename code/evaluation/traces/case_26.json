@@ -1,0 +1,124 @@
+{
+  "case_id": "case_26",
+  "started_at": "2026-12-13T11:21:59.992497+00:00",
+  "request": {
+    "campaign_id": "campaign_25",
+    "as_of": "2026-07-23",
+    "budget_usd": "162.0",
+    "objective": "cost_per_outcome",
+    "success_event": "retained_eligible_soundgear_clips_order",
+    "secondary_metric": "soundgear_clips_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "12"
+  },
+  "steps": [
+    {
+      "ts": "2026-12-13T11:21:59.993273+00:00",
+      "module": "evidence_retriever",
+      "action": "retrieve",
+      "detail": {
+        "n_scopes": 4,
+        "n_pairs": 16,
+        "n_comparisons": 0
+      }
+    },
+    {
+      "ts": "2026-12-13T11:22:00.119903+00:00",
+      "module": "creative_analyzer",
+      "action": "visual_asset",
+      "detail": {
+        "ad_id": "ad_117",
+        "media_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+        "media_kind": "video",
+        "analysis_status": "unavailable",
+        "frame_labels": [
+          "00:00",
+          "00:01.22",
+          "00:03.4",
+          "00:14.36",
+          "00:28.71"
+        ],
+        "observations": [],
+        "unavailable_reason": "Vision model credentials are not configured; semantic visual analysis was not performed."
+      }
+    },
+    {
+      "ts": "2026-12-13T11:22:00.286470+00:00",
+      "module": "creative_analyzer",
+      "action": "visual_asset",
+      "detail": {
+        "ad_id": "ad_120",
+        "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+        "media_kind": "video",
+        "analysis_status": "unavailable",
+        "frame_labels": [
+          "00:00",
+          "00:02.2",
+          "00:07.3",
+          "00:17.98",
+          "00:35.95"
+        ],
+        "observations": [],
+        "unavailable_reason": "Vision model credentials are not configured; semantic visual analysis was not performed."
+      }
+    },
+    {
+      "ts": "2026-12-13T11:22:00.286763+00:00",
+      "module": "creative_analyzer",
+      "action": "analyze",
+      "detail": {
+        "n_inspections": 4,
+        "n_visual_assets": 4,
+        "visual_statuses": [
+          "unavailable",
+          "unavailable",
+          "unavailable",
+          "unavailable"
+        ],
+        "n_recommendations": 4
+      }
+    },
+    {
+      "ts": "2026-12-13T11:22:00.286783+00:00",
+      "module": "comparison_engine",
+      "action": "compare",
+      "detail": {
+        "n": 0,
+        "analyzed": 0,
+        "proposed": 0
+      }
+    },
+    {
+      "ts": "2026-12-13T11:22:00.286876+00:00",
+      "module": "budget_validator",
+      "action": "validate",
+      "detail": {
+        "spent": 162.0,
+        "unallocated": 0.0,
+        "issues": []
+      }
+    },
+    {
+      "ts": "2026-12-13T11:22:00.287043+00:00",
+      "module": "decision_engine",
+      "action": "decide",
+      "detail": {
+        "n_alloc": 3,
+        "unallocated": 0,
+        "llm": false
+      }
+    }
+  ],
+  "model_calls": [],
+  "errors": [],
+  "fallbacks": [],
+  "finished_at": "2026-12-13T11:22:00.287051+00:00",
+  "result_summary": {
+    "n_allocations": 3,
+    "unallocated_budget_usd": 0,
+    "n_metrics": 16,
+    "n_creatives": 4,
+    "n_comparisons": 0,
+    "n_evidence": 58
+  }
+}

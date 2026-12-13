@@ -1,0 +1,101 @@
+{
+  "case_id": "case_219",
+  "started_at": "2026-12-13T11:24:34.879471+00:00",
+  "request": {
+    "campaign_id": "campaign_03",
+    "as_of": "2026-06-05",
+    "budget_usd": "130",
+    "objective": "cost_per_outcome",
+    "success_event": "first_fulfilled_attributed_app_order",
+    "secondary_metric": "seven_day_uninstall_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "steps": [
+    {
+      "ts": "2026-12-13T11:24:34.879700+00:00",
+      "module": "evidence_retriever",
+      "action": "retrieve",
+      "detail": {
+        "n_scopes": 3,
+        "n_pairs": 4,
+        "n_comparisons": 1
+      }
+    },
+    {
+      "ts": "2026-12-13T11:24:34.948986+00:00",
+      "module": "creative_analyzer",
+      "action": "visual_asset",
+      "detail": {
+        "ad_id": "ad_13",
+        "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+        "media_kind": "video",
+        "analysis_status": "unavailable",
+        "frame_labels": [
+          "00:00",
+          "00:03.33",
+          "00:06.67",
+          "00:09.9"
+        ],
+        "observations": [],
+        "unavailable_reason": "Vision model credentials are not configured; semantic visual analysis was not performed."
+      }
+    },
+    {
+      "ts": "2026-12-13T11:24:34.949032+00:00",
+      "module": "creative_analyzer",
+      "action": "analyze",
+      "detail": {
+        "n_inspections": 3,
+        "n_visual_assets": 2,
+        "visual_statuses": [
+          "unavailable",
+          "unavailable"
+        ],
+        "n_recommendations": 2
+      }
+    },
+    {
+      "ts": "2026-12-13T11:24:34.949159+00:00",
+      "module": "comparison_engine",
+      "action": "compare",
+      "detail": {
+        "n": 1,
+        "analyzed": 1,
+        "proposed": 0
+      }
+    },
+    {
+      "ts": "2026-12-13T11:24:34.949201+00:00",
+      "module": "budget_validator",
+      "action": "validate",
+      "detail": {
+        "spent": 130.0,
+        "unallocated": 0.0,
+        "issues": []
+      }
+    },
+    {
+      "ts": "2026-12-13T11:24:34.949280+00:00",
+      "module": "decision_engine",
+      "action": "decide",
+      "detail": {
+        "n_alloc": 1,
+        "unallocated": 0,
+        "llm": false
+      }
+    }
+  ],
+  "model_calls": [],
+  "errors": [],
+  "fallbacks": [],
+  "finished_at": "2026-12-13T11:24:34.949289+00:00",
+  "result_summary": {
+    "n_allocations": 1,
+    "unallocated_budget_usd": 0,
+    "n_metrics": 4,
+    "n_creatives": 2,
+    "n_comparisons": 1,
+    "n_evidence": 19
+  }
+}

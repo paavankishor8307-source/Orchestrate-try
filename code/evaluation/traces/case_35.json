@@ -1,0 +1,82 @@
+{
+  "case_id": "case_35",
+  "started_at": "2026-12-13T11:22:00.700917+00:00",
+  "request": {
+    "campaign_id": "campaign_17",
+    "as_of": "2026-04-15",
+    "budget_usd": "70",
+    "objective": "cost_per_outcome",
+    "success_event": "attended_eligible_kangoo_e_tech_test_drive",
+    "secondary_metric": "dealer_no_show_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "18"
+  },
+  "steps": [
+    {
+      "ts": "2026-12-13T11:22:00.701066+00:00",
+      "module": "evidence_retriever",
+      "action": "retrieve",
+      "detail": {
+        "n_scopes": 1,
+        "n_pairs": 2,
+        "n_comparisons": 0
+      }
+    },
+    {
+      "ts": "2026-12-13T11:22:00.701719+00:00",
+      "module": "creative_analyzer",
+      "action": "analyze",
+      "detail": {
+        "n_inspections": 2,
+        "n_visual_assets": 2,
+        "visual_statuses": [
+          "unavailable",
+          "unavailable"
+        ],
+        "n_recommendations": 2
+      }
+    },
+    {
+      "ts": "2026-12-13T11:22:00.701785+00:00",
+      "module": "comparison_engine",
+      "action": "compare",
+      "detail": {
+        "n": 1,
+        "analyzed": 0,
+        "proposed": 1
+      }
+    },
+    {
+      "ts": "2026-12-13T11:22:00.701933+00:00",
+      "module": "budget_validator",
+      "action": "validate",
+      "detail": {
+        "spent": 50.0,
+        "unallocated": 20.0,
+        "issues": []
+      }
+    },
+    {
+      "ts": "2026-12-13T11:22:00.702089+00:00",
+      "module": "decision_engine",
+      "action": "decide",
+      "detail": {
+        "n_alloc": 1,
+        "unallocated": 20,
+        "llm": false
+      }
+    }
+  ],
+  "model_calls": [],
+  "errors": [],
+  "fallbacks": [],
+  "finished_at": "2026-12-13T11:22:00.702099+00:00",
+  "result_summary": {
+    "n_allocations": 1,
+    "unallocated_budget_usd": 20,
+    "n_metrics": 2,
+    "n_creatives": 2,
+    "n_comparisons": 1,
+    "n_evidence": 12
+  }
+}

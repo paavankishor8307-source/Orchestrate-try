@@ -1,0 +1,114 @@
+{
+  "case_id": "case_68",
+  "started_at": "2026-12-13T11:24:33.198828+00:00",
+  "request": {
+    "campaign_id": "campaign_20",
+    "as_of": "2026-09-27",
+    "budget_usd": "125",
+    "objective": "cost_per_outcome",
+    "success_event": "retained_eligible_air_monarch_iv_order",
+    "secondary_metric": "eligible_air_monarch_iv_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "steps": [
+    {
+      "ts": "2026-12-13T11:24:33.199019+00:00",
+      "module": "evidence_retriever",
+      "action": "retrieve",
+      "detail": {
+        "n_scopes": 2,
+        "n_pairs": 3,
+        "n_comparisons": 0
+      }
+    },
+    {
+      "ts": "2026-12-13T11:24:33.206207+00:00",
+      "module": "creative_analyzer",
+      "action": "visual_asset",
+      "detail": {
+        "ad_id": "ad_92",
+        "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+        "media_kind": "image",
+        "analysis_status": "unavailable",
+        "frame_labels": [
+          "image"
+        ],
+        "observations": [],
+        "unavailable_reason": "Vision model credentials are not configured; semantic visual analysis was not performed."
+      }
+    },
+    {
+      "ts": "2026-12-13T11:24:33.211318+00:00",
+      "module": "creative_analyzer",
+      "action": "visual_asset",
+      "detail": {
+        "ad_id": "ad_93",
+        "media_path": "media/nike/air-monarch-work-3422506447952881.jpg",
+        "media_kind": "image",
+        "analysis_status": "unavailable",
+        "frame_labels": [
+          "image"
+        ],
+        "observations": [],
+        "unavailable_reason": "Vision model credentials are not configured; semantic visual analysis was not performed."
+      }
+    },
+    {
+      "ts": "2026-12-13T11:24:33.211351+00:00",
+      "module": "creative_analyzer",
+      "action": "analyze",
+      "detail": {
+        "n_inspections": 2,
+        "n_visual_assets": 2,
+        "visual_statuses": [
+          "unavailable",
+          "unavailable"
+        ],
+        "n_recommendations": 2
+      }
+    },
+    {
+      "ts": "2026-12-13T11:24:33.211364+00:00",
+      "module": "comparison_engine",
+      "action": "compare",
+      "detail": {
+        "n": 0,
+        "analyzed": 0,
+        "proposed": 0
+      }
+    },
+    {
+      "ts": "2026-12-13T11:24:33.211410+00:00",
+      "module": "budget_validator",
+      "action": "validate",
+      "detail": {
+        "spent": 125.0,
+        "unallocated": 0.0,
+        "issues": []
+      }
+    },
+    {
+      "ts": "2026-12-13T11:24:33.211482+00:00",
+      "module": "decision_engine",
+      "action": "decide",
+      "detail": {
+        "n_alloc": 1,
+        "unallocated": 0,
+        "llm": false
+      }
+    }
+  ],
+  "model_calls": [],
+  "errors": [],
+  "fallbacks": [],
+  "finished_at": "2026-12-13T11:24:33.211491+00:00",
+  "result_summary": {
+    "n_allocations": 1,
+    "unallocated_budget_usd": 0,
+    "n_metrics": 3,
+    "n_creatives": 2,
+    "n_comparisons": 0,
+    "n_evidence": 14
+  }
+}

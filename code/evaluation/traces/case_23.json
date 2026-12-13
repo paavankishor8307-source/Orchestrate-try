@@ -1,0 +1,187 @@
+{
+  "case_id": "case_23",
+  "started_at": "2026-12-13T11:21:59.777754+00:00",
+  "request": {
+    "campaign_id": "campaign_22",
+    "as_of": "2026-07-19",
+    "budget_usd": "137.0",
+    "objective": "cost_per_outcome",
+    "success_event": "fulfilled_paid_featured_tiramisu_drink_order",
+    "secondary_metric": "paid_pickup_cancellation_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "9"
+  },
+  "steps": [
+    {
+      "ts": "2026-12-13T11:21:59.778629+00:00",
+      "module": "evidence_retriever",
+      "action": "retrieve",
+      "detail": {
+        "n_scopes": 4,
+        "n_pairs": 20,
+        "n_comparisons": 0
+      }
+    },
+    {
+      "ts": "2026-12-13T11:21:59.798070+00:00",
+      "module": "creative_analyzer",
+      "action": "visual_asset",
+      "detail": {
+        "ad_id": "ad_104",
+        "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+        "media_kind": "image",
+        "analysis_status": "unavailable",
+        "frame_labels": [
+          "image"
+        ],
+        "observations": [],
+        "unavailable_reason": "Vision model credentials are not configured; semantic visual analysis was not performed."
+      }
+    },
+    {
+      "ts": "2026-12-13T11:21:59.803597+00:00",
+      "module": "creative_analyzer",
+      "action": "visual_asset",
+      "detail": {
+        "ad_id": "ad_104",
+        "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+        "media_kind": "image",
+        "analysis_status": "unavailable",
+        "frame_labels": [
+          "image"
+        ],
+        "observations": [],
+        "unavailable_reason": "Vision model credentials are not configured; semantic visual analysis was not performed."
+      }
+    },
+    {
+      "ts": "2026-12-13T11:21:59.809252+00:00",
+      "module": "creative_analyzer",
+      "action": "visual_asset",
+      "detail": {
+        "ad_id": "ad_104",
+        "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-03.jpg",
+        "media_kind": "image",
+        "analysis_status": "unavailable",
+        "frame_labels": [
+          "image"
+        ],
+        "observations": [],
+        "unavailable_reason": "Vision model credentials are not configured; semantic visual analysis was not performed."
+      }
+    },
+    {
+      "ts": "2026-12-13T11:21:59.814888+00:00",
+      "module": "creative_analyzer",
+      "action": "visual_asset",
+      "detail": {
+        "ad_id": "ad_106",
+        "media_path": "media/chagee/tiramisu-teas-2-1891550318706123-01.jpg",
+        "media_kind": "image",
+        "analysis_status": "unavailable",
+        "frame_labels": [
+          "image"
+        ],
+        "observations": [],
+        "unavailable_reason": "Vision model credentials are not configured; semantic visual analysis was not performed."
+      }
+    },
+    {
+      "ts": "2026-12-13T11:21:59.820458+00:00",
+      "module": "creative_analyzer",
+      "action": "visual_asset",
+      "detail": {
+        "ad_id": "ad_106",
+        "media_path": "media/chagee/tiramisu-teas-2-1891550318706123-02.jpg",
+        "media_kind": "image",
+        "analysis_status": "unavailable",
+        "frame_labels": [
+          "image"
+        ],
+        "observations": [],
+        "unavailable_reason": "Vision model credentials are not configured; semantic visual analysis was not performed."
+      }
+    },
+    {
+      "ts": "2026-12-13T11:21:59.826215+00:00",
+      "module": "creative_analyzer",
+      "action": "visual_asset",
+      "detail": {
+        "ad_id": "ad_106",
+        "media_path": "media/chagee/tiramisu-teas-2-1891550318706123-03.jpg",
+        "media_kind": "image",
+        "analysis_status": "unavailable",
+        "frame_labels": [
+          "image"
+        ],
+        "observations": [],
+        "unavailable_reason": "Vision model credentials are not configured; semantic visual analysis was not performed."
+      }
+    },
+    {
+      "ts": "2026-12-13T11:21:59.826282+00:00",
+      "module": "creative_analyzer",
+      "action": "analyze",
+      "detail": {
+        "n_inspections": 5,
+        "n_visual_assets": 11,
+        "visual_statuses": [
+          "unavailable",
+          "unavailable",
+          "unavailable",
+          "unavailable",
+          "unavailable",
+          "unavailable",
+          "unavailable",
+          "unavailable",
+          "unavailable",
+          "unavailable",
+          "unavailable"
+        ],
+        "n_recommendations": 11
+      }
+    },
+    {
+      "ts": "2026-12-13T11:21:59.826342+00:00",
+      "module": "comparison_engine",
+      "action": "compare",
+      "detail": {
+        "n": 1,
+        "analyzed": 0,
+        "proposed": 1
+      }
+    },
+    {
+      "ts": "2026-12-13T11:21:59.826412+00:00",
+      "module": "budget_validator",
+      "action": "validate",
+      "detail": {
+        "spent": 77.0,
+        "unallocated": 60.0,
+        "issues": []
+      }
+    },
+    {
+      "ts": "2026-12-13T11:21:59.826575+00:00",
+      "module": "decision_engine",
+      "action": "decide",
+      "detail": {
+        "n_alloc": 1,
+        "unallocated": 60,
+        "llm": false
+      }
+    }
+  ],
+  "model_calls": [],
+  "errors": [],
+  "fallbacks": [],
+  "finished_at": "2026-12-13T11:21:59.826582+00:00",
+  "result_summary": {
+    "n_allocations": 1,
+    "unallocated_budget_usd": 60,
+    "n_metrics": 20,
+    "n_creatives": 11,
+    "n_comparisons": 1,
+    "n_evidence": 70
+  }
+}

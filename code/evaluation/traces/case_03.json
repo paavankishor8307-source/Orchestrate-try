@@ -1,0 +1,149 @@
+{
+  "case_id": "case_03",
+  "started_at": "2026-12-13T11:21:58.873447+00:00",
+  "request": {
+    "campaign_id": "campaign_02",
+    "as_of": "2026-12-11",
+    "budget_usd": "185.0",
+    "objective": "max_confirmed_outcomes",
+    "success_event": "net_fulfilled_featured_apple_unit",
+    "secondary_metric": "late_gift_fulfillment_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "6"
+  },
+  "steps": [
+    {
+      "ts": "2026-12-13T11:21:58.874156+00:00",
+      "module": "evidence_retriever",
+      "action": "retrieve",
+      "detail": {
+        "n_scopes": 4,
+        "n_pairs": 20,
+        "n_comparisons": 0
+      }
+    },
+    {
+      "ts": "2026-12-13T11:21:58.881198+00:00",
+      "module": "creative_analyzer",
+      "action": "visual_asset",
+      "detail": {
+        "ad_id": "ad_11",
+        "media_path": "media/target/airpods-max-sound-waves-3648227128660176.jpg",
+        "media_kind": "image",
+        "analysis_status": "unavailable",
+        "frame_labels": [
+          "image"
+        ],
+        "observations": [],
+        "unavailable_reason": "Vision model credentials are not configured; semantic visual analysis was not performed."
+      }
+    },
+    {
+      "ts": "2026-12-13T11:21:58.884334+00:00",
+      "module": "creative_analyzer",
+      "action": "visual_asset",
+      "detail": {
+        "ad_id": "ad_08",
+        "media_path": "media/target/apple-holiday-assortment-1332346628909092.jpg",
+        "media_kind": "image",
+        "analysis_status": "unavailable",
+        "frame_labels": [
+          "image"
+        ],
+        "observations": [],
+        "unavailable_reason": "Vision model credentials are not configured; semantic visual analysis was not performed."
+      }
+    },
+    {
+      "ts": "2026-12-13T11:21:58.888279+00:00",
+      "module": "creative_analyzer",
+      "action": "visual_asset",
+      "detail": {
+        "ad_id": "ad_09",
+        "media_path": "media/target/apple-watch-series-12-1413050974101019.jpg",
+        "media_kind": "image",
+        "analysis_status": "unavailable",
+        "frame_labels": [
+          "image"
+        ],
+        "observations": [],
+        "unavailable_reason": "Vision model credentials are not configured; semantic visual analysis was not performed."
+      }
+    },
+    {
+      "ts": "2026-12-13T11:21:58.892733+00:00",
+      "module": "creative_analyzer",
+      "action": "visual_asset",
+      "detail": {
+        "ad_id": "ad_07",
+        "media_path": "media/target/airpods-max-product-still-1136690552479592.jpg",
+        "media_kind": "image",
+        "analysis_status": "unavailable",
+        "frame_labels": [
+          "image"
+        ],
+        "observations": [],
+        "unavailable_reason": "Vision model credentials are not configured; semantic visual analysis was not performed."
+      }
+    },
+    {
+      "ts": "2026-12-13T11:21:58.892767+00:00",
+      "module": "creative_analyzer",
+      "action": "analyze",
+      "detail": {
+        "n_inspections": 5,
+        "n_visual_assets": 5,
+        "visual_statuses": [
+          "unavailable",
+          "unavailable",
+          "unavailable",
+          "unavailable",
+          "unavailable"
+        ],
+        "n_recommendations": 5
+      }
+    },
+    {
+      "ts": "2026-12-13T11:21:58.892785+00:00",
+      "module": "comparison_engine",
+      "action": "compare",
+      "detail": {
+        "n": 0,
+        "analyzed": 0,
+        "proposed": 0
+      }
+    },
+    {
+      "ts": "2026-12-13T11:21:58.892846+00:00",
+      "module": "budget_validator",
+      "action": "validate",
+      "detail": {
+        "spent": 73.0,
+        "unallocated": 112.0,
+        "issues": []
+      }
+    },
+    {
+      "ts": "2026-12-13T11:21:58.892964+00:00",
+      "module": "decision_engine",
+      "action": "decide",
+      "detail": {
+        "n_alloc": 1,
+        "unallocated": 112,
+        "llm": false
+      }
+    }
+  ],
+  "model_calls": [],
+  "errors": [],
+  "fallbacks": [],
+  "finished_at": "2026-12-13T11:21:58.892970+00:00",
+  "result_summary": {
+    "n_allocations": 1,
+    "unallocated_budget_usd": 112,
+    "n_metrics": 20,
+    "n_creatives": 5,
+    "n_comparisons": 0,
+    "n_evidence": 70
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "case_id": "case_320",
+  "started_at": "2026-12-13T11:24:35.103237+00:00",
+  "request": {
+    "campaign_id": "campaign_25",
+    "as_of": "2026-07-14",
+    "budget_usd": "150",
+    "objective": "cost_per_outcome",
+    "success_event": "retained_eligible_soundgear_clips_order",
+    "secondary_metric": "eligible_soundgear_clips_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "steps": [
+    {
+      "ts": "2026-12-13T11:24:35.103449+00:00",
+      "module": "evidence_retriever",
+      "action": "retrieve",
+      "detail": {
+        "n_scopes": 2,
+        "n_pairs": 3,
+        "n_comparisons": 0
+      }
+    },
+    {
+      "ts": "2026-12-13T11:24:35.103781+00:00",
+      "module": "creative_analyzer",
+      "action": "analyze",
+      "detail": {
+        "n_inspections": 3,
+        "n_visual_assets": 3,
+        "visual_statuses": [
+          "unavailable",
+          "unavailable",
+          "unavailable"
+        ],
+        "n_recommendations": 3
+      }
+    },
+    {
+      "ts": "2026-12-13T11:24:35.103793+00:00",
+      "module": "comparison_engine",
+      "action": "compare",
+      "detail": {
+        "n": 0,
+        "analyzed": 0,
+        "proposed": 0
+      }
+    },
+    {
+      "ts": "2026-12-13T11:24:35.103828+00:00",
+      "module": "budget_validator",
+      "action": "validate",
+      "detail": {
+        "spent": 85.0,
+        "unallocated": 65.0,
+        "issues": []
+      }
+    },
+    {
+      "ts": "2026-12-13T11:24:35.103892+00:00",
+      "module": "decision_engine",
+      "action": "decide",
+      "detail": {
+        "n_alloc": 1,
+        "unallocated": 65,
+        "llm": false
+      }
+    }
+  ],
+  "model_calls": [],
+  "errors": [],
+  "fallbacks": [],
+  "finished_at": "2026-12-13T11:24:35.103898+00:00",
+  "result_summary": {
+    "n_allocations": 1,
+    "unallocated_budget_usd": 65,
+    "n_metrics": 3,
+    "n_creatives": 3,
+    "n_comparisons": 0,
+    "n_evidence": 17
+  }
+}

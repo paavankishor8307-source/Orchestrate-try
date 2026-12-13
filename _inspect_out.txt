@@ -1,0 +1,100 @@
+=== CSVS ===
+marketing_requests.csv n= 500 cols= ['case_id', 'campaign_id', 'question', 'as_of', 'decision_deadline', 'budget_usd', 'objective', 'success_event', 'outcome_value_usd', 'incentive_cost_usd', 'secondary_metric', 'secondary_operator', 'secondary_limit_pct']
+   case_id = case_36
+   campaign_id = campaign_02
+   question = We can run one more $125 block for Target. This request is to maximize the contribution from retained eligible units while preserving our se...
+   as_of = 2026-12-16
+   decision_deadline = 2026-12-19
+   budget_usd = 125
+   objective = net_value
+   success_event = net_fulfilled_featured_apple_unit
+   outcome_value_usd = 
+   incentive_cost_usd = 
+   secondary_metric = late_gift_fulfillment_rate
+   secondary_operator = <=
+   secondary_limit_pct = 6
+sample_marketing_requests.csv n= 37 cols= ['case_id', 'campaign_id', 'question', 'as_of', 'decision_deadline', 'budget_usd', 'objective', 'success_event', 'outcome_value_usd', 'incentive_cost_usd', 'secondary_metric', 'secondary_operator', 'secondary_limit_pct']
+   case_id = case_01
+   campaign_id = campaign_03
+   question = Boston's cheaper Starbucks video is on the booking list and Seattle has a video and a text ad under review. Divide the $180 using the comple...
+   as_of = 2026-06-05
+   decision_deadline = 2026-06-07
+   budget_usd = 180.0
+   objective = cost_per_outcome
+   success_event = first_fulfilled_attributed_app_order
+   outcome_value_usd = 
+   incentive_cost_usd = 
+   secondary_metric = seven_day_uninstall_rate
+   secondary_operator = <=
+   secondary_limit_pct = 10.0
+sample_output.csv n= 37 cols= ['case_id', 'allocations_json', 'unallocated_budget_usd', 'decision_metrics_json', 'creative_recommendations_json', 'comparisons_json', 'evidence_refs_json', 'rationale']
+   case_id = case_01
+   allocations_json = [{"ad_variant_id":"ad_12","scope":{"scope_id":"scope_110"},"allocation_usd":55},{"ad_variant_id":"ad_13","scope":{"scope_id":"scope_29"},"al...
+   unallocated_budget_usd = 15
+   decision_metrics_json = [{"ad_variant_id":"ad_13","scope":{"scope_id":"scope_110"},"primary":{"name":"cost_per_outcome","value":6.0,"unit":"USD","status":"confirmed...
+   creative_recommendations_json = [{"ad_variant_id":"ad_13","element":"video opening","reference":"00:03–00:04","proposed_change":"Open with the phone shot and the on-screen ...
+   comparisons_json = [{"status":"analyzed","comparison_id":"ab-test_01","arms":["arm_01","arm_02"],"varied":["video attached versus text only"],"held_fixed":["co...
+   evidence_refs_json = [{"source_id":"case_01","detail":"$180 remaining and 10% maximum uninstall rate"},{"source_id":"ab-test_01","detail":"Boston video versus te...
+   rationale = Use Boston text. The video is cheaper per order but misses the uninstall limit. In Seattle, the text ad’s uninstall report arrives Jun 8, a ...
+
+=== SQLITE ===
+
+#### ab_tests.sqlite
+tables: ['ab_tests']
+  ab_tests n=210 cols=[('comparison_id', 'TEXT', 1), ('arm_id', 'TEXT', 2), ('delivery_id', 'TEXT', 3), ('assignment_method', 'TEXT', 0), ('changed_element', 'TEXT', 0), ('held_fixed', 'TEXT', 0), ('reported_on', 'TEXT', 0)]
+    {'comparison_id': 'ab-test_01', 'arm_id': 'arm_01', 'delivery_id': 'delivery_01', 'assignment_method': 'Arm A drew its control group at random from “new eligible iPhone customers”. Starbucks ran this ad in Boston on 2026-05-26.', 'changed_element': 'This is the Starbucks control in Boston. The caption opens with “On a tight break? Order in the Starbucks app and choose a pickup time at a participating store....', 'held_fixed': 'Both arms shared copy, CTA label, offer, audience, placement, delivery dates, and total arm spend. The Starbucks control ran on Facebook feed in Boston on 2026-...', 'reported_on': '2026-06-03'}
+    {'comparison_id': 'ab-test_01', 'arm_id': 'arm_02', 'delivery_id': 'delivery_02', 'assignment_method': 'Arm B received a randomized share of “new eligible iPhone customers”. Starbucks ran this ad in Boston on 2026-05-26.', 'changed_element': 'This is the Starbucks treatment in Boston. The caption opens with “On a tight break? Order in the Starbucks app and choose a pickup time at a participating stor...', 'held_fixed': 'Both arms shared copy, CTA label, offer, audience, placement, delivery dates, and total arm spend. The Starbucks treatment ran on Facebook feed in Boston on 202...', 'reported_on': '2026-06-03'}
+    {'comparison_id': 'ab-test_32', 'arm_id': 'arm_01', 'delivery_id': 'delivery_517', 'assignment_method': 'Arm A drew its control group at random from “adults in participating shops’ pickup areas”. CHAGEE ran this ad in Los Angeles on 2026-07-02.', 'changed_element': 'This is the CHAGEE control in Los Angeles. The caption opens with “Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating...', 'held_fixed': 'Both arms shared audience, placement, caption, and total arm spend. The CHAGEE control ran on Facebook feed in Los Angeles on 2026-07-02.', 'reported_on': '2026-07-12'}
+
+#### ad_limits.sqlite
+tables: ['ad_limits']
+  ad_limits n=792 cols=[('limit_id', 'TEXT', 1), ('scope_id', 'TEXT', 0), ('ad_id', 'TEXT', 0), ('max_spend_usd', 'REAL', 0), ('remaining_capacity', 'INTEGER', 0), ('effective_on', 'TEXT', 0), ('reported_on', 'TEXT', 0), ('reason', 'TEXT', 0)]
+    {'limit_id': 'ad-limit_01', 'scope_id': 'scope_110', 'ad_id': 'ad_12', 'max_spend_usd': 55.0, 'remaining_capacity': 12, 'effective_on': '2026-06-05', 'reported_on': '2026-06-05', 'reason': 'Boston operations cleared up to $55 of additional spend for this placement and variant.'}
+    {'limit_id': 'ad-limit_02', 'scope_id': 'scope_114', 'ad_id': 'ad_71', 'max_spend_usd': 0.0, 'remaining_capacity': None, 'effective_on': '2026-05-10', 'reported_on': '2026-05-10', 'reason': "The creative names the other market's parlour."}
+    {'limit_id': 'ad-limit_03', 'scope_id': 'scope_114', 'ad_id': 'ad_74', 'max_spend_usd': 0.0, 'remaining_capacity': None, 'effective_on': '2026-05-10', 'reported_on': '2026-05-10', 'reason': "The creative names the other market's parlour."}
+
+#### ads.sqlite
+tables: ['ads']
+  ads n=221 cols=[('ad_id', 'TEXT', 1), ('campaign_id', 'TEXT', 0), ('ad_copy', 'TEXT', 0), ('cta', 'TEXT', 0), ('media_path', 'TEXT', 0), ('ad_source', 'TEXT', 0), ('brand', 'TEXT', 0)]
+    {'ad_id': 'ad_28', 'campaign_id': 'campaign_06', 'ad_copy': 'Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.', 'cta': 'Shop Now', 'media_path': 'media/att/bring-your-phone-still-1448495016928983.jpg', 'ad_source': 'campaign', 'brand': 'AT&T'}
+    {'ad_id': 'ad_52', 'campaign_id': 'campaign_11', 'ad_copy': 'Discover the Calico Critters Red Roof Cozy Cottage—your new home-sweet-home in Calico Village! 🏡✨', 'cta': 'Shop now', 'media_path': 'media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4', 'ad_source': 'campaign', 'brand': 'Barnes & Noble'}
+    {'ad_id': 'ad_121', 'campaign_id': 'campaign_25', 'ad_copy': 'Long distance sisters = saying yes to any excuse to be together 🥹 Grateful she’s always down for the adventure!!', 'cta': 'Shop now', 'media_path': 'media/jbl/soundgear-sisters-getaway-1148597707925628.mp4', 'ad_source': 'campaign', 'brand': 'JBL'}
+
+#### case_scopes.sqlite
+tables: ['case_scopes']
+  case_scopes n=1239 cols=[('scope_id', 'TEXT', 1), ('case_id', 'TEXT', 0), ('country', 'TEXT', 0), ('region', 'TEXT', 0), ('audience', 'TEXT', 0), ('platform', 'TEXT', 0), ('channel', 'TEXT', 0), ('device', 'TEXT', 0), ('os', 'TEXT', 0), ('language', 'TEXT', 0), ('age_band', 'TEXT', 0), ('eligible', 'INTEGER', 0), ('max_spend_usd', 'REAL', 0)]
+    {'scope_id': 'scope_01', 'case_id': 'case_10', 'country': 'KR', 'region': 'Seoul', 'audience': 'working professionals considering a foldable phone', 'platform': 'Facebook', 'channel': 'facebook_feed', 'device': 'mobile', 'os': 'iOS', 'language': 'ko-KR', 'age_band': '25–44', 'eligible': 0, 'max_spend_usd': None}
+    {'scope_id': 'scope_02', 'case_id': 'case_06', 'country': 'US', 'region': 'United States', 'audience': 'platform engineering leads', 'platform': 'Facebook', 'channel': 'facebook_feed', 'device': 'mobile', 'os': 'iOS', 'language': 'en-US', 'age_band': '18+', 'eligible': 1, 'max_spend_usd': 74.0}
+    {'scope_id': 'scope_03', 'case_id': 'case_30', 'country': 'SG', 'region': 'Singapore', 'audience': 'internal developer-tooling and platform engineering teams', 'platform': 'Facebook', 'channel': 'facebook_feed', 'device': 'desktop', 'os': 'web', 'language': 'en-SG', 'age_band': '25–49', 'eligible': 0, 'max_spend_usd': None}
+
+#### delivery_report.sqlite
+tables: ['delivery_report']
+  delivery_report n=2155 cols=[('delivery_id', 'TEXT', 1), ('scope_id', 'TEXT', 0), ('delivery_date', 'TEXT', 0), ('impressions', 'INTEGER', 0), ('clicks', 'INTEGER', 0), ('interactions', 'INTEGER', 0), ('video_starts', 'INTEGER', 0), ('spend_usd', 'REAL', 0), ('ad_id', 'TEXT', 0)]
+    {'delivery_id': 'delivery_01', 'scope_id': 'scope_110', 'delivery_date': '2026-05-26', 'impressions': 6400, 'clicks': 168, 'interactions': 245, 'video_starts': 1040, 'spend_usd': 72.0, 'ad_id': 'ad_13'}
+    {'delivery_id': 'delivery_02', 'scope_id': 'scope_110', 'delivery_date': '2026-05-26', 'impressions': 6400, 'clicks': 132, 'interactions': 164, 'video_starts': None, 'spend_usd': 72.0, 'ad_id': 'ad_12'}
+    {'delivery_id': 'delivery_03', 'scope_id': 'scope_29', 'delivery_date': '2026-05-27', 'impressions': 7550, 'clicks': 193, 'interactions': 271, 'video_starts': 1180, 'spend_usd': 90.0, 'ad_id': 'ad_13'}
+
+#### outcome_reports.sqlite
+tables: ['outcome_reports']
+  outcome_reports n=4571 cols=[('report_id', 'TEXT', 1), ('delivery_id', 'TEXT', 0), ('event', 'TEXT', 0), ('stage', 'TEXT', 0), ('count', 'INTEGER', 0), ('reported_on', 'TEXT', 0), ('settles_on', 'TEXT', 0), ('measurement_definition', 'TEXT', 0)]
+    {'report_id': 'outcome-report_01', 'delivery_id': 'delivery_01', 'event': 'attributed_new_install', 'stage': 'funnel', 'count': 25, 'reported_on': '2026-05-29', 'settles_on': None, 'measurement_definition': None}
+    {'report_id': 'outcome-report_02', 'delivery_id': 'delivery_01', 'event': 'first_fulfilled_attributed_app_order', 'stage': 'outcome', 'count': 12, 'reported_on': '2026-05-29', 'settles_on': None, 'measurement_definition': None}
+    {'report_id': 'outcome-report_03', 'delivery_id': 'delivery_02', 'event': 'attributed_new_install', 'stage': 'funnel', 'count': 25, 'reported_on': '2026-05-29', 'settles_on': None, 'measurement_definition': None}
+
+#### secondary_reports.sqlite
+tables: ['secondary_reports']
+  secondary_reports n=2193 cols=[('report_id', 'TEXT', 1), ('delivery_id', 'TEXT', 0), ('metric', 'TEXT', 0), ('numerator', 'INTEGER', 0), ('denominator', 'INTEGER', 0), ('window_days', 'INTEGER', 0), ('reported_on', 'TEXT', 0), ('settles_on', 'TEXT', 0)]
+    {'report_id': 'secondary-report_01', 'delivery_id': 'delivery_01', 'metric': 'seven_day_uninstall_rate', 'numerator': 3, 'denominator': 25, 'window_days': 7, 'reported_on': '2026-06-03', 'settles_on': None}
+    {'report_id': 'secondary-report_02', 'delivery_id': 'delivery_02', 'metric': 'seven_day_uninstall_rate', 'numerator': 1, 'denominator': 25, 'window_days': 7, 'reported_on': '2026-06-03', 'settles_on': None}
+    {'report_id': 'secondary-report_03', 'delivery_id': 'delivery_03', 'metric': 'seven_day_uninstall_rate', 'numerator': 1, 'denominator': 30, 'window_days': 7, 'reported_on': '2026-06-04', 'settles_on': None}
+
+#### video_segment_metrics.sqlite
+tables: ['video_segment_metrics']
+  video_segment_metrics n=594 cols=[('segment_report_id', 'TEXT', 1), ('delivery_id', 'TEXT', 0), ('segment_start_ms', 'INTEGER', 0), ('segment_end_ms', 'INTEGER', 0), ('playbacks_at_start', 'INTEGER', 0), ('playbacks_at_end', 'INTEGER', 0), ('cta_clicks', 'INTEGER', 0), ('reported_on', 'TEXT', 0)]
+    {'segment_report_id': 'video-segment_01', 'delivery_id': 'delivery_03', 'segment_start_ms': 0, 'segment_end_ms': 3000, 'playbacks_at_start': 1180, 'playbacks_at_end': 690, 'cta_clicks': 14, 'reported_on': '2026-05-28'}
+    {'segment_report_id': 'video-segment_02', 'delivery_id': 'delivery_03', 'segment_start_ms': 3000, 'segment_end_ms': 4000, 'playbacks_at_start': 690, 'playbacks_at_end': 580, 'cta_clicks': 36, 'reported_on': '2026-05-28'}
+    {'segment_report_id': 'video-segment_03', 'delivery_id': 'delivery_45', 'segment_start_ms': 0, 'segment_end_ms': 3100, 'playbacks_at_start': 567, 'playbacks_at_end': 390, 'cta_clicks': 10, 'reported_on': '2026-05-17'}
+
+=== MEDIA ===
+folders 39 ['amazon', 'amul', 'anker-soundcore', 'apple', 'att', 'barnes-and-noble', 'best-buy', 'bose', 'cadbury', 'chagee', 'cursor', 'dailyobjects', 'draftkings', 'dunkin', 'flipkart', 'ford-pro-uk', 'github', 'gong-cha-vietnam', 'google-pixel', 'hersheys', 'ikea', 'jbl', 'lindt', 'linkedin', 'lovable', 'meesho', 'new-balance', 'nike', 'nvidia', 'postman', 'puma', 'ramp', 'red-bull', 'renault', 'samsung', 'square', 'starbucks', 'stripe', 'target']
+files 88 {'.mp4': 28, '.jpg': 60}

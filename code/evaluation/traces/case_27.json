@@ -1,0 +1,120 @@
+{
+  "case_id": "case_27",
+  "started_at": "2026-12-13T11:22:00.288026+00:00",
+  "request": {
+    "campaign_id": "campaign_26",
+    "as_of": "2026-06-27",
+    "budget_usd": "197.0",
+    "objective": "net_value",
+    "success_event": "retained_eligible_coastal_collection_order",
+    "secondary_metric": "coastal_collection_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "7"
+  },
+  "steps": [
+    {
+      "ts": "2026-12-13T11:22:00.288879+00:00",
+      "module": "evidence_retriever",
+      "action": "retrieve",
+      "detail": {
+        "n_scopes": 4,
+        "n_pairs": 16,
+        "n_comparisons": 0
+      }
+    },
+    {
+      "ts": "2026-12-13T11:22:00.372948+00:00",
+      "module": "creative_analyzer",
+      "action": "visual_asset",
+      "detail": {
+        "ad_id": "ad_124",
+        "media_path": "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+        "media_kind": "video",
+        "analysis_status": "unavailable",
+        "frame_labels": [
+          "00:00",
+          "00:00.85",
+          "00:03.62",
+          "00:04.36",
+          "00:08.71"
+        ],
+        "observations": [],
+        "unavailable_reason": "Vision model credentials are not configured; semantic visual analysis was not performed."
+      }
+    },
+    {
+      "ts": "2026-12-13T11:22:00.379812+00:00",
+      "module": "creative_analyzer",
+      "action": "visual_asset",
+      "detail": {
+        "ad_id": "ad_123",
+        "media_path": "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+        "media_kind": "image",
+        "analysis_status": "unavailable",
+        "frame_labels": [
+          "image"
+        ],
+        "observations": [],
+        "unavailable_reason": "Vision model credentials are not configured; semantic visual analysis was not performed."
+      }
+    },
+    {
+      "ts": "2026-12-13T11:22:00.379999+00:00",
+      "module": "creative_analyzer",
+      "action": "analyze",
+      "detail": {
+        "n_inspections": 4,
+        "n_visual_assets": 4,
+        "visual_statuses": [
+          "unavailable",
+          "unavailable",
+          "unavailable",
+          "unavailable"
+        ],
+        "n_recommendations": 4
+      }
+    },
+    {
+      "ts": "2026-12-13T11:22:00.380018+00:00",
+      "module": "comparison_engine",
+      "action": "compare",
+      "detail": {
+        "n": 0,
+        "analyzed": 0,
+        "proposed": 0
+      }
+    },
+    {
+      "ts": "2026-12-13T11:22:00.380090+00:00",
+      "module": "budget_validator",
+      "action": "validate",
+      "detail": {
+        "spent": 170.0,
+        "unallocated": 27.0,
+        "issues": []
+      }
+    },
+    {
+      "ts": "2026-12-13T11:22:00.380222+00:00",
+      "module": "decision_engine",
+      "action": "decide",
+      "detail": {
+        "n_alloc": 2,
+        "unallocated": 27,
+        "llm": false
+      }
+    }
+  ],
+  "model_calls": [],
+  "errors": [],
+  "fallbacks": [],
+  "finished_at": "2026-12-13T11:22:00.380230+00:00",
+  "result_summary": {
+    "n_allocations": 2,
+    "unallocated_budget_usd": 27,
+    "n_metrics": 16,
+    "n_creatives": 4,
+    "n_comparisons": 0,
+    "n_evidence": 57
+  }
+}

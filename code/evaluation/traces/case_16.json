@@ -1,0 +1,124 @@
+{
+  "case_id": "case_16",
+  "started_at": "2026-12-13T11:21:59.445898+00:00",
+  "request": {
+    "campaign_id": "campaign_15",
+    "as_of": "2026-12-17",
+    "budget_usd": "200.0",
+    "objective": "cost_per_outcome",
+    "success_event": "fulfilled_featured_multipack_order",
+    "secondary_metric": "multipack_stock_cancellation_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "steps": [
+    {
+      "ts": "2026-12-13T11:21:59.446636+00:00",
+      "module": "evidence_retriever",
+      "action": "retrieve",
+      "detail": {
+        "n_scopes": 4,
+        "n_pairs": 16,
+        "n_comparisons": 0
+      }
+    },
+    {
+      "ts": "2026-12-13T11:21:59.591695+00:00",
+      "module": "creative_analyzer",
+      "action": "visual_asset",
+      "detail": {
+        "ad_id": "ad_67",
+        "media_path": "media/red-bull/festive-plans-1-1141689365129194.mp4",
+        "media_kind": "video",
+        "analysis_status": "unavailable",
+        "frame_labels": [
+          "00:00",
+          "00:01.34",
+          "00:03.47",
+          "00:02",
+          "00:04"
+        ],
+        "observations": [],
+        "unavailable_reason": "Vision model credentials are not configured; semantic visual analysis was not performed."
+      }
+    },
+    {
+      "ts": "2026-12-13T11:21:59.716577+00:00",
+      "module": "creative_analyzer",
+      "action": "visual_asset",
+      "detail": {
+        "ad_id": "ad_70",
+        "media_path": "media/red-bull/festive-plans-2-4732549503647523.mp4",
+        "media_kind": "video",
+        "analysis_status": "unavailable",
+        "frame_labels": [
+          "00:00",
+          "00:01.34",
+          "00:03.47",
+          "00:02",
+          "00:04"
+        ],
+        "observations": [],
+        "unavailable_reason": "Vision model credentials are not configured; semantic visual analysis was not performed."
+      }
+    },
+    {
+      "ts": "2026-12-13T11:21:59.716787+00:00",
+      "module": "creative_analyzer",
+      "action": "analyze",
+      "detail": {
+        "n_inspections": 4,
+        "n_visual_assets": 4,
+        "visual_statuses": [
+          "unavailable",
+          "unavailable",
+          "unavailable",
+          "unavailable"
+        ],
+        "n_recommendations": 4
+      }
+    },
+    {
+      "ts": "2026-12-13T11:21:59.716804+00:00",
+      "module": "comparison_engine",
+      "action": "compare",
+      "detail": {
+        "n": 0,
+        "analyzed": 0,
+        "proposed": 0
+      }
+    },
+    {
+      "ts": "2026-12-13T11:21:59.717083+00:00",
+      "module": "budget_validator",
+      "action": "validate",
+      "detail": {
+        "spent": 164.0,
+        "unallocated": 36.0,
+        "issues": []
+      }
+    },
+    {
+      "ts": "2026-12-13T11:21:59.717224+00:00",
+      "module": "decision_engine",
+      "action": "decide",
+      "detail": {
+        "n_alloc": 3,
+        "unallocated": 36,
+        "llm": false
+      }
+    }
+  ],
+  "model_calls": [],
+  "errors": [],
+  "fallbacks": [],
+  "finished_at": "2026-12-13T11:21:59.717231+00:00",
+  "result_summary": {
+    "n_allocations": 3,
+    "unallocated_budget_usd": 36,
+    "n_metrics": 16,
+    "n_creatives": 4,
+    "n_comparisons": 0,
+    "n_evidence": 58
+  }
+}

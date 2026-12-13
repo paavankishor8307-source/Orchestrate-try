@@ -1,0 +1,116 @@
+{
+  "case_id": "case_15",
+  "started_at": "2026-12-13T11:21:59.432501+00:00",
+  "request": {
+    "campaign_id": "campaign_14",
+    "as_of": "2026-09-20",
+    "budget_usd": "171.0",
+    "objective": "cost_per_outcome",
+    "success_event": "eligible_attributed_first_app_open",
+    "secondary_metric": "first_session_eligibility_rejection_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "5"
+  },
+  "steps": [
+    {
+      "ts": "2026-12-13T11:21:59.433149+00:00",
+      "module": "evidence_retriever",
+      "action": "retrieve",
+      "detail": {
+        "n_scopes": 4,
+        "n_pairs": 16,
+        "n_comparisons": 0
+      }
+    },
+    {
+      "ts": "2026-12-13T11:21:59.439786+00:00",
+      "module": "creative_analyzer",
+      "action": "visual_asset",
+      "detail": {
+        "ad_id": "ad_66",
+        "media_path": "media/draftkings/battle-royale-app-1697032385453118.jpg",
+        "media_kind": "image",
+        "analysis_status": "unavailable",
+        "frame_labels": [
+          "image"
+        ],
+        "observations": [],
+        "unavailable_reason": "Vision model credentials are not configured; semantic visual analysis was not performed."
+      }
+    },
+    {
+      "ts": "2026-12-13T11:21:59.444618+00:00",
+      "module": "creative_analyzer",
+      "action": "visual_asset",
+      "detail": {
+        "ad_id": "ad_64",
+        "media_path": "media/draftkings/football-season-app-1321092556798997.jpg",
+        "media_kind": "image",
+        "analysis_status": "unavailable",
+        "frame_labels": [
+          "image"
+        ],
+        "observations": [],
+        "unavailable_reason": "Vision model credentials are not configured; semantic visual analysis was not performed."
+      }
+    },
+    {
+      "ts": "2026-12-13T11:21:59.444672+00:00",
+      "module": "creative_analyzer",
+      "action": "analyze",
+      "detail": {
+        "n_inspections": 4,
+        "n_visual_assets": 4,
+        "visual_statuses": [
+          "unavailable",
+          "unavailable",
+          "unavailable",
+          "unavailable"
+        ],
+        "n_recommendations": 4
+      }
+    },
+    {
+      "ts": "2026-12-13T11:21:59.444733+00:00",
+      "module": "comparison_engine",
+      "action": "compare",
+      "detail": {
+        "n": 1,
+        "analyzed": 0,
+        "proposed": 1
+      }
+    },
+    {
+      "ts": "2026-12-13T11:21:59.444806+00:00",
+      "module": "budget_validator",
+      "action": "validate",
+      "detail": {
+        "spent": 70.0,
+        "unallocated": 101.0,
+        "issues": []
+      }
+    },
+    {
+      "ts": "2026-12-13T11:21:59.444947+00:00",
+      "module": "decision_engine",
+      "action": "decide",
+      "detail": {
+        "n_alloc": 1,
+        "unallocated": 101,
+        "llm": false
+      }
+    }
+  ],
+  "model_calls": [],
+  "errors": [],
+  "fallbacks": [],
+  "finished_at": "2026-12-13T11:21:59.444954+00:00",
+  "result_summary": {
+    "n_allocations": 1,
+    "unallocated_budget_usd": 101,
+    "n_metrics": 16,
+    "n_creatives": 4,
+    "n_comparisons": 1,
+    "n_evidence": 57
+  }
+}

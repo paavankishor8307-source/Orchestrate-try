@@ -1,0 +1,89 @@
+{
+  "case_id": "case_265",
+  "started_at": "2026-12-13T11:24:35.026061+00:00",
+  "request": {
+    "campaign_id": "campaign_07",
+    "as_of": "2026-05-14",
+    "budget_usd": "150",
+    "objective": "cost_per_outcome",
+    "success_event": "retained_eligible_stack_case_order",
+    "secondary_metric": "eligible_case_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "steps": [
+    {
+      "ts": "2026-12-13T11:24:35.026261+00:00",
+      "module": "evidence_retriever",
+      "action": "retrieve",
+      "detail": {
+        "n_scopes": 2,
+        "n_pairs": 3,
+        "n_comparisons": 0
+      }
+    },
+    {
+      "ts": "2026-12-13T11:24:35.028091+00:00",
+      "module": "creative_analyzer",
+      "action": "analyze",
+      "detail": {
+        "n_inspections": 2,
+        "n_visual_assets": 9,
+        "visual_statuses": [
+          "unavailable",
+          "unavailable",
+          "unavailable",
+          "unavailable",
+          "unavailable",
+          "unavailable",
+          "unavailable",
+          "unavailable",
+          "unavailable"
+        ],
+        "n_recommendations": 9
+      }
+    },
+    {
+      "ts": "2026-12-13T11:24:35.028145+00:00",
+      "module": "comparison_engine",
+      "action": "compare",
+      "detail": {
+        "n": 1,
+        "analyzed": 0,
+        "proposed": 1
+      }
+    },
+    {
+      "ts": "2026-12-13T11:24:35.028188+00:00",
+      "module": "budget_validator",
+      "action": "validate",
+      "detail": {
+        "spent": 110.0,
+        "unallocated": 40.0,
+        "issues": []
+      }
+    },
+    {
+      "ts": "2026-12-13T11:24:35.028278+00:00",
+      "module": "decision_engine",
+      "action": "decide",
+      "detail": {
+        "n_alloc": 2,
+        "unallocated": 40,
+        "llm": false
+      }
+    }
+  ],
+  "model_calls": [],
+  "errors": [],
+  "fallbacks": [],
+  "finished_at": "2026-12-13T11:24:35.028284+00:00",
+  "result_summary": {
+    "n_allocations": 2,
+    "unallocated_budget_usd": 40,
+    "n_metrics": 3,
+    "n_creatives": 9,
+    "n_comparisons": 1,
+    "n_evidence": 16
+  }
+}

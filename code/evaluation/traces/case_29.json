@@ -1,0 +1,116 @@
+{
+  "case_id": "case_29",
+  "started_at": "2026-12-13T11:22:00.383301+00:00",
+  "request": {
+    "campaign_id": "campaign_28",
+    "as_of": "2026-09-08",
+    "budget_usd": "145.0",
+    "objective": "cost_per_outcome",
+    "success_event": "verified_first_sandbox_campaign_published",
+    "secondary_metric": "sandbox_publish_verification_rate",
+    "secondary_operator": ">=",
+    "secondary_limit_pct": "90"
+  },
+  "steps": [
+    {
+      "ts": "2026-12-13T11:22:00.384040+00:00",
+      "module": "evidence_retriever",
+      "action": "retrieve",
+      "detail": {
+        "n_scopes": 4,
+        "n_pairs": 16,
+        "n_comparisons": 0
+      }
+    },
+    {
+      "ts": "2026-12-13T11:22:00.391740+00:00",
+      "module": "creative_analyzer",
+      "action": "visual_asset",
+      "detail": {
+        "ad_id": "ad_134",
+        "media_path": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+        "media_kind": "image",
+        "analysis_status": "unavailable",
+        "frame_labels": [
+          "image"
+        ],
+        "observations": [],
+        "unavailable_reason": "Vision model credentials are not configured; semantic visual analysis was not performed."
+      }
+    },
+    {
+      "ts": "2026-12-13T11:22:00.397146+00:00",
+      "module": "creative_analyzer",
+      "action": "visual_asset",
+      "detail": {
+        "ad_id": "ad_133",
+        "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+        "media_kind": "image",
+        "analysis_status": "unavailable",
+        "frame_labels": [
+          "image"
+        ],
+        "observations": [],
+        "unavailable_reason": "Vision model credentials are not configured; semantic visual analysis was not performed."
+      }
+    },
+    {
+      "ts": "2026-12-13T11:22:00.397196+00:00",
+      "module": "creative_analyzer",
+      "action": "analyze",
+      "detail": {
+        "n_inspections": 4,
+        "n_visual_assets": 4,
+        "visual_statuses": [
+          "unavailable",
+          "unavailable",
+          "unavailable",
+          "unavailable"
+        ],
+        "n_recommendations": 4
+      }
+    },
+    {
+      "ts": "2026-12-13T11:22:00.397218+00:00",
+      "module": "comparison_engine",
+      "action": "compare",
+      "detail": {
+        "n": 0,
+        "analyzed": 0,
+        "proposed": 0
+      }
+    },
+    {
+      "ts": "2026-12-13T11:22:00.397285+00:00",
+      "module": "budget_validator",
+      "action": "validate",
+      "detail": {
+        "spent": 96.0,
+        "unallocated": 49.0,
+        "issues": []
+      }
+    },
+    {
+      "ts": "2026-12-13T11:22:00.397426+00:00",
+      "module": "decision_engine",
+      "action": "decide",
+      "detail": {
+        "n_alloc": 1,
+        "unallocated": 49,
+        "llm": false
+      }
+    }
+  ],
+  "model_calls": [],
+  "errors": [],
+  "fallbacks": [],
+  "finished_at": "2026-12-13T11:22:00.397434+00:00",
+  "result_summary": {
+    "n_allocations": 1,
+    "unallocated_budget_usd": 49,
+    "n_metrics": 16,
+    "n_creatives": 4,
+    "n_comparisons": 0,
+    "n_evidence": 57
+  }
+}

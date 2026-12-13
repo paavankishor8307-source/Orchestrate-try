@@ -1,0 +1,275 @@
+================================================================================
+case_01 camp=campaign_03 obj=cost_per_outcome bud=180.0 unalloc=15 as_of=2026-06-05
+  q=Boston's cheaper Starbucks video is on the booking list and Seattle has a video and a text ad under review. Divide the $180 using the completed Boston comparison and the Seattle re
+  allocs=[{'ad_variant_id': 'ad_12', 'scope': {'scope_id': 'scope_110'}, 'allocation_usd': 55}, {'ad_variant_id': 'ad_13', 'scope': {'scope_id': 'scope_29'}, 'allocation_usd': 110}]
+  spent=165 unalloc=15 sum=180.0
+  n_metrics=4 n_creative=1 n_comp=2
+  creative=[{'ad_variant_id': 'ad_13', 'element': 'video opening', 'reference': '00:03–00:04', 'proposed_change': 'Open with the phone shot and the on-screen line “Order ahead in the app.”', 'reason': 'The phone shot gives viewers a clear next step. Test it up front and measure completed orders.', 'source_id': 'video-segment_02'}]
+  comp={'status': 'analyzed', 'comparison_id': 'ab-test_01', 'arms': ['arm_01', 'arm_02'], 'varied': ['video attached versus text only'], 'held_fixed': ['copy', 'CTA', 'offer', 'audience', 'placement', 'spend']} finding=Video was cheaper at $6 per fulfilled order, but 12% uninstalls missed the 10% limit. Text passed at 4% and cost $9 per 
+  comp={'status': 'proposed', 'comparison_id': None, 'arms': ['current opening', 'order ahead shown first'], 'varied': ['opening scene'], 'held_fixed': ['Seattle audience', 'copy', 'CTA', 'offer', 'placement'], 'decision_rule': 'Switch if the edit lowers cost per fulfilled first order and seven-day uninstalls stay at or below 10% after both arms settle.'} finding=
+  rationale=Use Boston text. The video is cheaper per order but misses the uninstall limit. In Seattle, the text ad’s uninstall report arrives Jun 8, a day late for this decision. Keep the Seattle video and try the order-ahead phone shot as its opener.
+================================================================================
+case_02 camp=campaign_01 obj=cost_per_outcome bud=171.0 unalloc=17 as_of=2026-01-17
+  q=An IKEA reviewer copied the 30 Chicago kit requests into the approval sheet. Find the delivery those requests came from and check whether that audience can be booked. Put together 
+  allocs=[{'ad_variant_id': 'ad_05', 'scope': {'scope_id': 'scope_54'}, 'allocation_usd': 77}, {'ad_variant_id': 'ad_04', 'scope': {'scope_id': 'scope_40'}, 'allocation_usd': 77}]
+  spent=154 unalloc=17 sum=171.0
+  n_metrics=10 n_creative=0 n_comp=0
+  rationale=Chicago’s 30-request line came from an ineligible audience. Use ad_04 there, with 19 eligible requests and a 5% rejection rate. Keep the approved New York placement.
+================================================================================
+case_03 camp=campaign_02 obj=max_confirmed_outcomes bud=185.0 unalloc=112 as_of=2026-12-11
+  q=Target has a Chicago holiday pickup slot open. The Chicago creative with the most eligible fulfilled units also logged late orders. Work out the largest number of late orders that 
+  allocs=[{'ad_variant_id': 'ad_06', 'scope': {'scope_id': 'scope_76'}, 'allocation_usd': 73}]
+  spent=73 unalloc=112 sum=185.0
+  n_metrics=10 n_creative=0 n_comp=0
+  rationale=The Twin Cities buy has ended. In Chicago, ad_08 had four late orders out of 23 and failed the 6% limit. Ad_06 passed with one late order out of 24.
+================================================================================
+case_04 camp=campaign_03 obj=cost_per_outcome bud=165.0 unalloc=84 as_of=2026-05-26
+  q=Store ops needs a Seattle Starbucks booking today. One uninstall report will arrive tomorrow. Using only today's evidence, choose the pickup ad and check whether tomorrow's pending
+  allocs=[{'ad_variant_id': 'ad_16', 'scope': {'scope_id': 'scope_69'}, 'allocation_usd': 81}]
+  spent=81 unalloc=84 sum=165.0
+  n_metrics=10 n_creative=0 n_comp=0
+  rationale=Use ad_16 in Seattle. It costs $3.94 per fulfilled first order and passes the uninstall limit. Even if ad_15’s pending review clears, it still costs $5.85 per order.
+================================================================================
+case_05 camp=campaign_04 obj=cost_per_outcome bud=182.0 unalloc=21 as_of=2026-12-07
+  q=Cadbury can still book ads around participating Secret Santa posters in Greater London and the West Midlands. Turn the confirmed gift claims for your two selected placements into c
+  allocs=[{'ad_variant_id': 'ad_21', 'scope': {'scope_id': 'scope_117'}, 'allocation_usd': 87}, {'ad_variant_id': 'ad_23', 'scope': {'scope_id': 'scope_88'}, 'allocation_usd': 74}]
+  spent=161 unalloc=21 sum=182.0
+  n_metrics=10 n_creative=0 n_comp=0
+  rationale=Count confirmed gift claims. Scans show interest. The West Midlands buy brought in 41.51 eligible claims per $100 of historical spend, compared with 28.57 in London.
+================================================================================
+case_06 camp=campaign_05 obj=cost_per_outcome bud=160.0 unalloc=0 as_of=2026-02-04
+  q=Postman's account lead wants one cost-per-download figure for the ad you would renew across the United States and Canada. Build it from the two approved deliveries and explain how 
+  allocs=[{'ad_variant_id': 'ad_27', 'scope': {'scope_id': 'scope_02'}, 'allocation_usd': 74}, {'ad_variant_id': 'ad_27', 'scope': {'scope_id': 'scope_104'}, 'allocation_usd': 86}]
+  spent=160 unalloc=0 sum=160.0
+  n_metrics=8 n_creative=0 n_comp=0
+  rationale=Use ad_27 in both approved markets. Together they spent $105 and delivered the intended PDF 37 times, or $2.84 per confirmed download.
+================================================================================
+case_07 camp=campaign_06 obj=cost_per_outcome bud=200.0 unalloc=57 as_of=2026-03-10
+  q=The AT&T deck counts individual phone activity. Billing will credit a household after all four lines are active and the required ports are complete. Approve the Dallas–Fort Worth a
+  allocs=[{'ad_variant_id': 'ad_31', 'scope': {'scope_id': 'scope_92'}, 'allocation_usd': 65}, {'ad_variant_id': 'ad_28', 'scope': {'scope_id': 'scope_48'}, 'allocation_usd': 78}]
+  spent=143 unalloc=57 sum=200.0
+  n_metrics=8 n_creative=0 n_comp=0
+  rationale=Count households with all four activations and transfers complete. The two funded ads produced 26 qualifying households. Both markets pass the transfer-failure check on their own, with two failures in 28 reviews combined.
+================================================================================
+case_08 camp=campaign_07 obj=cost_per_outcome bud=131.0 unalloc=49 as_of=2026-05-07
+  q=Mumbai has one Stack Leatherette buy left before the stock refresh. Select the funded variant, then stress-test its reviewed return rate by counting one additional return in the sa
+  allocs=[{'ad_variant_id': 'ad_36', 'scope': {'scope_id': 'scope_119'}, 'allocation_usd': 82}]
+  spent=82 unalloc=49 sum=131.0
+  n_metrics=10 n_creative=0 n_comp=0
+  rationale=Use ad_36 in Mumbai. One return in 16 passes the 9% limit. A second return in the same group would push it to 12.50%. Delhi NCR has no spend room.
+================================================================================
+case_09 camp=campaign_08 obj=cost_per_outcome bud=200.0 unalloc=36 as_of=2026-11-07
+  q=The Apple team wants to reuse one trade-in message across California and New York. Price the bookings independently, then pull the actual copy and cost per eligible estimate for th
+  allocs=[{'ad_variant_id': 'ad_38', 'scope': {'scope_id': 'scope_118'}, 'allocation_usd': 98}, {'ad_variant_id': 'ad_40', 'scope': {'scope_id': 'scope_90'}, 'allocation_usd': 66}]
+  spent=164 unalloc=36 sum=200.0
+  n_metrics=8 n_creative=0 n_comp=0
+  rationale=Use the model-and-condition ad in California at $3.28 per eligible estimate. New York’s upgrade-savings ad earns its spot at $4.29. Both figures count first estimates from supported devices.
+================================================================================
+case_10 camp=campaign_09 obj=cost_per_outcome bud=177.0 unalloc=0 as_of=2026-03-21
+  q=A regional buyer can keep the Fold8 creative the same across both bookings if the local evidence supports it. Commit the current budget by market and tell me exactly which placemen
+  allocs=[{'ad_variant_id': 'ad_41', 'scope': {'scope_id': 'scope_42'}, 'allocation_usd': 103}, {'ad_variant_id': 'ad_41', 'scope': {'scope_id': 'scope_36'}, 'allocation_usd': 74}]
+  spent=177 unalloc=0 sum=177.0
+  n_metrics=8 n_creative=0 n_comp=0
+  rationale=Keep ad_41 in both markets. Each passes on its own returns data. California reaches its cap, and Texas could take $3 more if money opens up.
+================================================================================
+case_11 camp=campaign_10 obj=cost_per_outcome bud=200.0 unalloc=56 as_of=2026-08-07
+  q=NVIDIA's Northeast lead brief cites the largest number of confirmed guide downloads, while the account contract imposes a delivery-success floor. Compute the percentage-point gap f
+  allocs=[{'ad_variant_id': 'ad_47', 'scope': {'scope_id': 'scope_17'}, 'allocation_usd': 78}, {'ad_variant_id': 'ad_48', 'scope': {'scope_id': 'scope_96'}, 'allocation_usd': 66}]
+  spent=144 unalloc=56 sum=200.0
+  n_metrics=8 n_creative=0 n_comp=0
+  rationale=The Northeast’s volume leader, ad_48, delivered 20 of 25 guides successfully. That’s 80%, below the 92% floor. Use ad_47 there, which cleared it at 15 of 16.
+================================================================================
+case_12 camp=campaign_11 obj=net_value bud=125.0 unalloc=0 as_of=2026-12-16
+  q=Barnes & Noble has $125 to commit before the playset shipping cutoff. Use the stated retained-order value to show net contribution per dollar of observed ad spend for each bookable
+  allocs=[{'ad_variant_id': 'ad_53', 'scope': {'scope_id': 'scope_101'}, 'allocation_usd': 75}, {'ad_variant_id': 'ad_53', 'scope': {'scope_id': 'scope_46'}, 'allocation_usd': 50}]
+  spent=125 unalloc=0 sum=125.0
+  n_metrics=8 n_creative=0 n_comp=0
+  rationale=Book the Midwest first. It produced less total net value than the Northeast, but more per dollar of spend ($5.39 versus $4.70).
+================================================================================
+case_13 camp=campaign_12 obj=cost_per_outcome bud=200.0 unalloc=200 as_of=2026-01-19
+  q=Ramp needs a signed media plan before the demo-buy deadline. Explain separately what blocks the Northeast and West Coast. Find one pending Northeast candidate the buyer could revis
+  allocs=[]
+  spent=0 unalloc=200 sum=200.0
+  n_metrics=8 n_creative=0 n_comp=0
+  rationale=Hold the spend. The settled Northeast option misses the no-show limit. Revisit ad_56 once its Jan 20 report lands if it meets the 15% cap. The West Coast report arrives Jan 23, a day after the booking deadline.
+================================================================================
+case_14 camp=campaign_13 obj=cost_per_outcome bud=160.0 unalloc=3 as_of=2026-04-01
+  q=Fanout's onboarding team sees a high number of scheduled announcements and wants to boost the prompts. Find the Pacific promo with the most confirmed two-channel publishes and chec
+  allocs=[{'ad_variant_id': 'ad_59', 'scope': {'scope_id': 'scope_57'}, 'allocation_usd': 69}, {'ad_variant_id': 'ad_60', 'scope': {'scope_id': 'scope_14'}, 'allocation_usd': 88}]
+  spent=157 unalloc=3 sum=160.0
+  n_metrics=10 n_creative=0 n_comp=0
+  rationale=Pacific ad_58 has 20 verified publishes, but its 80% review rate misses the 89% floor. Use ad_59 in the Pacific at 17 of 18 and ad_60 in the East at 16 of 17.
+================================================================================
+case_15 camp=campaign_14 obj=cost_per_outcome bud=171.0 unalloc=101 as_of=2026-09-20
+  q=Kickoff is tomorrow, and the buyer has funding for the active DraftKings slot in designated area B. A historic area B delivery looks stronger, and area A still shows eligible audie
+  allocs=[{'ad_variant_id': 'ad_63', 'scope': {'scope_id': 'scope_99'}, 'allocation_usd': 70}]
+  spent=70 unalloc=101 sum=171.0
+  n_metrics=8 n_creative=0 n_comp=0
+  rationale=Use ad_63 for area B. It had one rejected session out of 25. Ad_64’s 30 first opens came from an ineligible audience, and area A has a zero spend cap.
+================================================================================
+case_16 camp=campaign_15 obj=cost_per_outcome bud=200.0 unalloc=36 as_of=2026-12-17
+  q=The Red Bull retailer will take part of the London booking for the cheapest qualifying multipack ad and offers additional eligible capacity elsewhere. Show the order in which you w
+  allocs=[{'ad_variant_id': 'ad_69', 'scope': {'scope_id': 'scope_93'}, 'allocation_usd': 30}, {'ad_variant_id': 'ad_70', 'scope': {'scope_id': 'scope_121'}, 'allocation_usd': 89}, {'ad_variant_id': 'ad_70', 'scope': {'scope_id': 'scope_93'}, 'allocation_usd': 45}]
+  spent=164 unalloc=36 sum=200.0
+  n_metrics=8 n_creative=0 n_comp=0
+  rationale=London’s $30 ad cap uses part of its $75 market cap. Ad_70 can use London’s remaining room and its separate West Midlands allocation. Rank the open placements on settled multipack orders.
+================================================================================
+case_17 camp=campaign_16 obj=cost_per_outcome bud=128.0 unalloc=0 as_of=2026-05-10
+  q=One Amul market wants to lift the local creative straight into the other parlour's ad slot. Use the wording on the live ads and their current approval records to identify which mes
+  allocs=[{'ad_variant_id': 'ad_73', 'scope': {'scope_id': 'scope_114'}, 'allocation_usd': 69}, {'ad_variant_id': 'ad_71', 'scope': {'scope_id': 'scope_63'}, 'allocation_usd': 59}]
+  spent=128 unalloc=0 sum=128.0
+  n_metrics=8 n_creative=0 n_comp=0
+  rationale=Keep the Panchvati copy in Nashik. Ad_71 names that parlour and has a zero spend cap in Parbhani. The generic nearby-parlour ad works in Parbhani and had 18 qualifying purchases with one rejection in 19 reviews.
+================================================================================
+case_18 camp=campaign_17 obj=cost_per_outcome bud=200.0 unalloc=54 as_of=2026-04-13
+  q=Renault's dealer review wants to turn the next media reservation into attended Kangoo E-Tech drives. Use the approved Greater London and West Midlands reports. Translate the two fu
+  allocs=[{'ad_variant_id': 'ad_76', 'scope': {'scope_id': 'scope_12'}, 'allocation_usd': 78}, {'ad_variant_id': 'ad_75', 'scope': {'scope_id': 'scope_122'}, 'allocation_usd': 68}]
+  spent=146 unalloc=54 sum=200.0
+  n_metrics=8 n_creative=0 n_comp=0
+  rationale=The featured-trim attendance rates are 13 of 14 in the West Midlands and 12 of 13 in Greater London. Both pass the no-show check. Spend up to each placement’s available cap.
+================================================================================
+case_19 camp=campaign_18 obj=cost_per_outcome bud=182.0 unalloc=101 as_of=2026-07-07
+  q=Amazon Grocery is out of Chicago delivery slots. Atlanta has one candidate with a cheaper fulfilled basket and an unfinished substitution review. Commit the dollars that can be bac
+  allocs=[{'ad_variant_id': 'ad_82', 'scope': {'scope_id': 'scope_74'}, 'allocation_usd': 81}]
+  spent=81 unalloc=101 sum=182.0
+  n_metrics=8 n_creative=0 n_comp=0
+  rationale=Use ad_82 in Atlanta for now. Ad_84 would be cheaper at $3.18 versus $3.45 per fulfilled order, but its substitution report is due Jul 8. Chicago has no spend room.
+================================================================================
+case_20 camp=campaign_19 obj=cost_per_outcome bud=191.0 unalloc=23 as_of=2026-11-27
+  q=Flipkart is deciding whether to extend the payday ads after order starts came in. The same creative may win in Hyderabad and Pune. Show the share of that ad's observed order starts
+  allocs=[{'ad_variant_id': 'ad_87', 'scope': {'scope_id': 'scope_34'}, 'allocation_usd': 94}, {'ad_variant_id': 'ad_87', 'scope': {'scope_id': 'scope_09'}, 'allocation_usd': 74}]
+  spent=168 unalloc=23 sum=191.0
+  n_metrics=10 n_creative=0 n_comp=0
+  rationale=Use ad_87 in Hyderabad and Pune within their own caps. Both pass the delivery-failure limit. Hyderabad turned 20 of 37 starts into delivered orders, versus 18 of 52 in Pune.
+================================================================================
+case_21 camp=campaign_20 obj=cost_per_outcome bud=154.0 unalloc=0 as_of=2026-09-30
+  q=Nike wants to know how close the Air Monarch IV recommendations are to the return ceiling before it repeats either buy. Identify the two ads to fund in California and New York and 
+  allocs=[{'ad_variant_id': 'ad_92', 'scope': {'scope_id': 'scope_68'}, 'allocation_usd': 99}, {'ad_variant_id': 'ad_94', 'scope': {'scope_id': 'scope_08'}, 'allocation_usd': 55}]
+  spent=154 unalloc=0 sum=154.0
+  n_metrics=8 n_creative=0 n_comp=0
+  rationale=Both selected Nike ads clear the 10% returns ceiling. California has 4.12 points of room at 5.88%, and New York has 4.44 points at 5.56%. Use each market’s retained orders for the buy.
+================================================================================
+case_22 camp=campaign_21 obj=cost_per_outcome bud=200.0 unalloc=44 as_of=2026-10-16
+  q=PUMA's early-access report ranks ads by installs. Find the variant with the most installs in each approved market and check whether those install leaders qualify for a first-order 
+  allocs=[{'ad_variant_id': 'ad_99', 'scope': {'scope_id': 'scope_23'}, 'allocation_usd': 78}, {'ad_variant_id': 'ad_100', 'scope': {'scope_id': 'scope_109'}, 'allocation_usd': 78}]
+  spent=156 unalloc=44 sum=200.0
+  n_metrics=8 n_creative=0 n_comp=0
+  rationale=Use ad_99 in Texas. Ad_98 led on installs but got ten fulfilled first orders on $54. In Colorado, ad_97’s uninstall report is still pending, so use ad_100 for the purchase goal.
+================================================================================
+case_23 camp=campaign_22 obj=cost_per_outcome bud=137.0 unalloc=60 as_of=2026-07-19
+  q=CHAGEE has run out of Los Angeles pickup slots. In Orange County, the apparent winner on fulfilled volume lost customers after ordering. Compare its cancellations with those of the
+  allocs=[{'ad_variant_id': 'ad_103', 'scope': {'scope_id': 'scope_59'}, 'allocation_usd': 77}]
+  spent=77 unalloc=60 sum=137.0
+  n_metrics=10 n_creative=0 n_comp=0
+  rationale=Use ad_103 for Orange County pickup. Ad_102 had more fulfilled orders, but six of 31 reviewed orders were cancelled (19.35%). Ad_103 had one cancellation in 22 and clears the limit.
+================================================================================
+case_24 camp=campaign_23 obj=cost_per_outcome bud=177.0 unalloc=0 as_of=2026-10-08
+  q=The Stripe handoff shows zero misroutes for one cohort and a blank for another. Decide where to buy the next US Eastern and US Pacific traffic for completed test-mode checkouts. Id
+  allocs=[{'ad_variant_id': 'ad_107', 'scope': {'scope_id': 'scope_38'}, 'allocation_usd': 84}, {'ad_variant_id': 'ad_108', 'scope': {'scope_id': 'scope_66'}, 'allocation_usd': 93}]
+  spent=177 unalloc=0 sum=177.0
+  n_metrics=8 n_creative=0 n_comp=0
+  rationale=Use the assigned test-mode link. Eastern ad_107 had zero misroutes in 30 reviews. Ad_112 has checkout completions but no published misroute count, so it can’t clear the check at cutoff.
+================================================================================
+case_25 camp=campaign_24 obj=cost_per_outcome bud=171.0 unalloc=106 as_of=2026-02-15
+  q=Lovable's West Coast reviewer is treating a result exactly at the quality floor as a rejection. Apply the operator in the request and reserve the supported spend. Then calculate th
+  allocs=[{'ad_variant_id': 'ad_113', 'scope': {'scope_id': 'scope_94'}, 'allocation_usd': 65}]
+  spent=65 unalloc=106 sum=171.0
+  n_metrics=8 n_creative=0 n_comp=0
+  rationale=Use ad_113 in the West Coast window. Its 47 verified projects out of 50 meet the floor exactly. One fewer project would drop it to 92%, below the requirement.
+================================================================================
+case_26 camp=campaign_25 obj=cost_per_outcome bud=162.0 unalloc=0 as_of=2026-07-23
+  q=JBL's Florida stock note limits one Clips variant, and another buyer wants to move all the money to California. Show a spending order that uses the Florida ad cap once, fills the b
+  allocs=[{'ad_variant_id': 'ad_120', 'scope': {'scope_id': 'scope_70'}, 'allocation_usd': 25}, {'ad_variant_id': 'ad_120', 'scope': {'scope_id': 'scope_113'}, 'allocation_usd': 87}, {'ad_variant_id': 'ad_117', 'scope': {'scope_id': 'scope_70'}, 'allocation_usd': 50}]
+  spent=162 unalloc=0 sum=162.0
+  n_metrics=8 n_creative=0 n_comp=0
+  rationale=Florida ad_120 hits its stock cap at $25. Use the next placements in retained-order efficiency order. Florida ad_117 fits under the same $105 state cap.
+================================================================================
+case_27 camp=campaign_26 obj=net_value bud=197.0 unalloc=27 as_of=2026-06-27
+  q=Bose finance wants the Coastal Collection reservations justified after returns. Pick the funded New York and Massachusetts variants and give the observed net contribution for each 
+  allocs=[{'ad_variant_id': 'ad_124', 'scope': {'scope_id': 'scope_26'}, 'allocation_usd': 84}, {'ad_variant_id': 'ad_123', 'scope': {'scope_id': 'scope_07'}, 'allocation_usd': 86}]
+  spent=170 unalloc=27 sum=197.0
+  n_metrics=8 n_creative=0 n_comp=0
+  rationale=New York ad_124 and Massachusetts ad_123 produced $620 and $536 net. Each has $42 at stake if one credited order is reversed. Keep each buy inside its stock limit.
+================================================================================
+case_28 camp=campaign_27 obj=cost_per_outcome bud=177.0 unalloc=23 as_of=2026-05-18
+  q=Hershey's is checking whether the next Northeast and Midwest Creme Bar buys have enough room for a substitution error. Commit only to the strongest eligible placements. For each bo
+  allocs=[{'ad_variant_id': 'ad_127', 'scope': {'scope_id': 'scope_81'}, 'allocation_usd': 76}, {'ad_variant_id': 'ad_128', 'scope': {'scope_id': 'scope_22'}, 'allocation_usd': 78}]
+  spent=154 unalloc=23 sum=177.0
+  n_metrics=8 n_creative=0 n_comp=0
+  rationale=Both featured-bar ads pass at one substitution in 21 reviews. A second substitution would put either at 9.52%, above the 9% limit.
+================================================================================
+case_29 camp=campaign_28 obj=cost_per_outcome bud=145.0 unalloc=49 as_of=2026-09-08
+  q=LinkedIn's account team wants to use an overseas signup report to justify the Texas sandbox buy. Identify the highest verified-publish count in the archive and explain why that sco
+  allocs=[{'ad_variant_id': 'ad_132', 'scope': {'scope_id': 'scope_55'}, 'allocation_usd': 96}]
+  spent=96 unalloc=49 sum=145.0
+  n_metrics=8 n_creative=0 n_comp=0
+  rationale=Texas is the only open intake and ad_132 clears verification at 15 of 16. Mexico City is out of scope even with 27 verified publishes. New York has reached its cap.
+================================================================================
+case_30 camp=campaign_29 obj=cost_per_outcome bud=188.0 unalloc=36 as_of=2026-10-21
+  q=Cursor wants a Northeast and West Coast booking before the current review window ends. Find a contrasting pair of clearing ads at market level. Then write a testable sentence that 
+  allocs=[{'ad_variant_id': 'ad_135', 'scope': {'scope_id': 'scope_71'}, 'allocation_usd': 71}, {'ad_variant_id': 'ad_137', 'scope': {'scope_id': 'scope_27'}, 'allocation_usd': 81}]
+  spent=152 unalloc=36 sum=188.0
+  n_metrics=8 n_creative=1 n_comp=1
+  creative=[{'ad_variant_id': 'ad_137', 'element': 'primary copy', 'proposed_change': 'Lead with “Run the assigned starter tests before you submit your review.”'}]
+  comp={'status': 'proposed', 'held_fixed': ['video', 'audience', 'placement', 'budget'], 'decision_rule': 'Switch if reviews of passing changes get cheaper and starter-review failures stay at or below 16%.', 'varied': ['starter-test instruction'], 'comparison_id': None, 'arms': ['Current ad_137 copy', 'ad_137 with a starter-test instruction']} finding=
+  rationale=Keep funding ads that produce passing change reviews. Test one line asking developers to run the assigned starter tests before submitting. Keep the audience and spend the same, and switch if verified reviews get cheaper while failures stay 
+================================================================================
+case_31 camp=campaign_30 obj=cost_per_outcome bud=151.0 unalloc=0 as_of=2026-11-26
+  q=The GitHub Copilot install chart is being used to justify the next rollout. Rebuild the comparison around first verified workflow completions for the two funded cohorts. Give their
+  allocs=[{'ad_variant_id': 'ad_139', 'scope': {'scope_id': 'scope_82'}, 'allocation_usd': 79}, {'ad_variant_id': 'ad_139', 'scope': {'scope_id': 'scope_61'}, 'allocation_usd': 72}]
+  spent=151 unalloc=0 sum=151.0
+  n_metrics=8 n_creative=0 n_comp=0
+  rationale=Use ad_139 in both markets. It costs $3.06 per verified workflow in the Northeast and $3.75 on the West Coast. The Northeast reaches its cap. The West Coast can take $7 more.
+================================================================================
+case_32 camp=campaign_22 obj=cost_per_outcome bud=40 unalloc=0 as_of=2026-07-12
+  q=CHAGEE's designer says the single-cup framing caused the Los Angeles lift. Recover the observed difference in fulfilled pickups at equal spend from the finished test. Decide which 
+  allocs=[{'ad_variant_id': 'ad_102', 'scope': {'scope_id': 'scope_123'}, 'allocation_usd': 40}]
+  spent=40 unalloc=0 sum=40.0
+  n_metrics=2 n_creative=1 n_comp=2
+  creative=[{'ad_variant_id': 'ad_102', 'element': 'cup count', 'proposed_change': 'Make a two-cup version of the oolong still. Keep the drink, background, and caption.', 'reference': 'The winning still shows one Da Hong Pao oolong cup.'}]
+  comp={'status': 'analyzed', 'arms': ['arm_01', 'arm_02'], 'held_fixed': ['audience', 'placement', 'caption', 'spend'], 'comparison_id': 'ab-test_32', 'varied': ['flavor', 'composition']} finding=At $36 per arm, oolong had 18 fulfilled pickups at $2 each and 2% cancellations. Matcha had 12 at $3 each and 3% cancell
+  comp={'status': 'proposed', 'comparison_id': None, 'arms': ['Current one-cup oolong still (ad_102)', 'Matched two-cup oolong still'], 'varied': ['Number of oolong cups shown'], 'held_fixed': ['oolong flavor', 'caption', 'offer', 'Los Angeles pickup audience', 'placement', 'delivery dates', 'arm spend'], 'decision_rule': 'Switch to two cups if cost per fulfilled pickup falls and paid pickup cancellations stay at or below 8%. Otherwise keep one cup.'} finding=
+  rationale=Use the one-cup oolong still at $2 per fulfilled pickup and 2% cancellations. The test also changed flavor, so cup count needs its own test. Keep the oolong, audience, and spend fixed.
+================================================================================
+case_33 camp=campaign_19 obj=cost_per_outcome bud=50 unalloc=0 as_of=2026-11-18
+  q=Meesho's first-order ad mentions free delivery alongside several incentives. The Hyderabad Flipkart buyer wants to borrow that angle for the $50 decision. Read the actual peer crea
+  allocs=[{'ad_variant_id': 'ad_85', 'scope': {'scope_id': 'scope_124'}, 'allocation_usd': 50}]
+  spent=50 unalloc=0 sum=50.0
+  n_metrics=1 n_creative=1 n_comp=1
+  creative=[{'ad_variant_id': 'ad_85', 'element': 'delivery copy', 'proposed_change': 'Test a first-order delivery line that the client can actually offer.'}]
+  comp={'status': 'proposed', 'held_fixed': ['price', 'placement', 'audience'], 'decision_rule': 'Switch if the delivery line lowers cost per eligible first delivered app order and delivery failures stay at or below 10%.', 'varied': ['approved delivery copy'], 'comparison_id': None, 'arms': ['Current ad_85 copy', 'ad_85 with the approved first-order delivery message']} finding=
+  rationale=Use the client’s fulfilled first orders to choose the ad. Meesho’s free-delivery line is worth testing, but it also ran with a first-order discount in a separate flight. Test the delivery line with the client’s audience, price, and offer he
+================================================================================
+case_34 camp=campaign_03 obj=cost_per_outcome bud=0 unalloc=0 as_of=2026-06-15
+  q=Seattle has already assigned the Starbucks spend. Compare CTA clicks per 100 playbacks at the start of the current opening and the later pickup-time selector. Recommend a single op
+  allocs=[]
+  spent=0 unalloc=0 sum=0.0
+  n_metrics=1 n_creative=1 n_comp=1
+  creative=[{'ad_variant_id': 'ad_13', 'element': 'opening shot', 'reference': '00:04–00:07.8', 'proposed_change': 'Open on the pickup-time selector.', 'source_id': 'video-segment_473', 'reason': 'The selector drew 29 CTA clicks from 549 starts at that point. That gives us a shot to test up front.'}]
+  comp={'status': 'proposed', 'held_fixed': ['copy', 'store audience', 'offer'], 'decision_rule': 'Switch if the pickup selector lowers cost per fulfilled first app order and seven-day uninstalls stay at or below 10%.', 'varied': ['opening shot'], 'comparison_id': None, 'arms': ['Current pickup video opening', 'Pickup-time selector first']} finding=
+  rationale=Hold the rollout and test the pickup selector as the opener. The selector drew 29 CTA clicks across 549 starts at that point (5.28 per 100), versus 0.71 in the opening. Judge the new cut on fulfilled first orders and uninstalls.
+================================================================================
+case_35 camp=campaign_17 obj=cost_per_outcome bud=70 unalloc=20 as_of=2026-04-15
+  q=The cheaper West Midlands Renault dealer has stopped taking appointments. Use the two signed ad limits to place today's $70. Then tell the dealer which route you would ask to reope
+  allocs=[{'ad_variant_id': 'ad_76', 'scope': {'scope_id': 'scope_126'}, 'allocation_usd': 50}]
+  spent=50 unalloc=20 sum=70.0
+  n_metrics=2 n_creative=0 n_comp=0
+  rationale=Use ad_76. It costs $5 per attended drive and can take $50. Ad_75 is cheaper at $3 but has a zero cap. If that placement reopens with the same eligibility and results, it can take the $20 left.
+================================================================================
+case_636 camp=campaign_30 obj=cost_per_outcome bud=150 unalloc=60 as_of=2026-11-22
+  q=The release-notes team can reserve an experiment at $25 of media for each arm. First book the current Copilot ad with mature results up to the Northeast rollout cap. Draft a contro
+  allocs=[{'ad_variant_id': 'ad_139', 'scope': {'scope_id': 'scope_327'}, 'allocation_usd': 90}]
+  spent=90 unalloc=60 sum=150.0
+  n_metrics=2 n_creative=1 n_comp=1
+  creative=[{'ad_variant_id': 'ad_139', 'element': 'second sentence of the copy', 'reference': 'Run the assigned steps and check the result in your practice organization.', 'proposed_change': 'Replace the second sentence with “In your practice organization, compare the generated release notes with the expected output.”', 'reason': 'Name the exact check users need to complete.', 'source_id': 'ad_139'}]
+  comp={'status': 'proposed', 'comparison_id': None, 'arms': ['A: ad_139 with its current verification instruction', 'B: ad_139 with the second sentence spelling out the expected-output check'], 'varied': ['Wording of the verification instruction in the second sentence'], 'held_fixed': ['Opening line', 'Release-notes video', 'Download CTA', 'Assigned workflow', 'Northeast iOS Facebook Feed audience', 'Dates', 'Media budget per arm'], 'estimated_cost_usd': 50, 'available_for_test_usd': 60, 'fits_budget': True, 'decision_rule': 'Split the eligible audience at random. Once results settle, switch to B if verified workflows cost less and verification failures stay at or below 6%. Keep A if the result is unclear.'} finding=
+  rationale=Keep ad_139. It passes the 6% verification failure limit, while cheaper ad_142 fails at 8.33%. The signed rollout cap leaves enough for two $25 test arms and $10 to spare.
+================================================================================
+case_637 camp=campaign_30 obj=cost_per_outcome bud=150 unalloc=30 as_of=2026-11-22
+  q=Finance wants the Northeast Copilot rollout fully booked up to the signed cap before it considers a copy experiment. Compare the mature workflow results and protect the verificatio
+  allocs=[{'ad_variant_id': 'ad_139', 'scope': {'scope_id': 'scope_328'}, 'allocation_usd': 120}]
+  spent=120 unalloc=30 sum=150.0
+  n_metrics=2 n_creative=1 n_comp=1
+  creative=[{'ad_variant_id': 'ad_139', 'element': 'second sentence of the copy', 'reference': 'Run the assigned steps and check the result in your practice organization.', 'proposed_change': 'Replace the second sentence with “In your practice organization, compare the generated release notes with the expected output.”', 'reason': 'Name the exact check users need to complete.', 'source_id': 'ad_139'}]
+  comp={'status': 'proposed', 'comparison_id': None, 'arms': ['A: ad_139 with its current verification instruction', 'B: ad_139 with the second sentence spelling out the expected-output check'], 'varied': ['Wording of the verification instruction in the second sentence'], 'held_fixed': ['Opening line', 'Release-notes video', 'Download CTA', 'Assigned workflow', 'Northeast iOS Facebook Feed audience', 'Dates', 'Media budget per arm'], 'estimated_cost_usd': 50, 'available_for_test_usd': 30, 'fits_budget': False, 'decision_rule': 'Split the eligible audience at random. Once results settle, switch to B if verified workflows cost less and verification failures stay at or below 6%. Keep A if the result is unclear.'} finding=
+  rationale=Keep ad_139. Cheaper ad_142 misses the 6% verification failure limit at 8.33%. Defer the test because its two arms cost $20 more than the balance after rollout.

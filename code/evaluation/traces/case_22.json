@@ -1,0 +1,79 @@
+{
+  "case_id": "case_22",
+  "started_at": "2026-12-13T11:21:59.774201+00:00",
+  "request": {
+    "campaign_id": "campaign_21",
+    "as_of": "2026-10-16",
+    "budget_usd": "200.0",
+    "objective": "cost_per_outcome",
+    "success_event": "fulfilled_first_app_order_from_new_install",
+    "secondary_metric": "seven_day_uninstall_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "steps": [
+    {
+      "ts": "2026-12-13T11:21:59.774905+00:00",
+      "module": "evidence_retriever",
+      "action": "retrieve",
+      "detail": {
+        "n_scopes": 4,
+        "n_pairs": 16,
+        "n_comparisons": 0
+      }
+    },
+    {
+      "ts": "2026-12-13T11:21:59.776649+00:00",
+      "module": "creative_analyzer",
+      "action": "analyze",
+      "detail": {
+        "n_inspections": 4,
+        "n_visual_assets": 0,
+        "visual_statuses": [],
+        "n_recommendations": 0
+      }
+    },
+    {
+      "ts": "2026-12-13T11:21:59.776663+00:00",
+      "module": "comparison_engine",
+      "action": "compare",
+      "detail": {
+        "n": 0,
+        "analyzed": 0,
+        "proposed": 0
+      }
+    },
+    {
+      "ts": "2026-12-13T11:21:59.776723+00:00",
+      "module": "budget_validator",
+      "action": "validate",
+      "detail": {
+        "spent": 156.0,
+        "unallocated": 44.0,
+        "issues": []
+      }
+    },
+    {
+      "ts": "2026-12-13T11:21:59.776890+00:00",
+      "module": "decision_engine",
+      "action": "decide",
+      "detail": {
+        "n_alloc": 2,
+        "unallocated": 44,
+        "llm": false
+      }
+    }
+  ],
+  "model_calls": [],
+  "errors": [],
+  "fallbacks": [],
+  "finished_at": "2026-12-13T11:21:59.776901+00:00",
+  "result_summary": {
+    "n_allocations": 2,
+    "unallocated_budget_usd": 44,
+    "n_metrics": 16,
+    "n_creatives": 0,
+    "n_comparisons": 0,
+    "n_evidence": 53
+  }
+}

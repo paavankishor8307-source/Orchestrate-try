@@ -1,0 +1,117 @@
+{
+  "case_id": "case_20",
+  "started_at": "2026-12-13T11:21:59.751332+00:00",
+  "request": {
+    "campaign_id": "campaign_19",
+    "as_of": "2026-11-27",
+    "budget_usd": "191.0",
+    "objective": "cost_per_outcome",
+    "success_event": "first_paid_delivered_eligible_app_order",
+    "secondary_metric": "first_delivery_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "11"
+  },
+  "steps": [
+    {
+      "ts": "2026-12-13T11:21:59.752313+00:00",
+      "module": "evidence_retriever",
+      "action": "retrieve",
+      "detail": {
+        "n_scopes": 4,
+        "n_pairs": 20,
+        "n_comparisons": 0
+      }
+    },
+    {
+      "ts": "2026-12-13T11:21:59.762950+00:00",
+      "module": "creative_analyzer",
+      "action": "visual_asset",
+      "detail": {
+        "ad_id": "ad_90",
+        "media_path": "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+        "media_kind": "image",
+        "analysis_status": "unavailable",
+        "frame_labels": [
+          "image"
+        ],
+        "observations": [],
+        "unavailable_reason": "Vision model credentials are not configured; semantic visual analysis was not performed."
+      }
+    },
+    {
+      "ts": "2026-12-13T11:21:59.768436+00:00",
+      "module": "creative_analyzer",
+      "action": "visual_asset",
+      "detail": {
+        "ad_id": "ad_87",
+        "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+        "media_kind": "image",
+        "analysis_status": "unavailable",
+        "frame_labels": [
+          "image"
+        ],
+        "observations": [],
+        "unavailable_reason": "Vision model credentials are not configured; semantic visual analysis was not performed."
+      }
+    },
+    {
+      "ts": "2026-12-13T11:21:59.768485+00:00",
+      "module": "creative_analyzer",
+      "action": "analyze",
+      "detail": {
+        "n_inspections": 5,
+        "n_visual_assets": 5,
+        "visual_statuses": [
+          "unavailable",
+          "unavailable",
+          "unavailable",
+          "unavailable",
+          "unavailable"
+        ],
+        "n_recommendations": 5
+      }
+    },
+    {
+      "ts": "2026-12-13T11:21:59.768604+00:00",
+      "module": "comparison_engine",
+      "action": "compare",
+      "detail": {
+        "n": 1,
+        "analyzed": 0,
+        "proposed": 1
+      }
+    },
+    {
+      "ts": "2026-12-13T11:21:59.768712+00:00",
+      "module": "budget_validator",
+      "action": "validate",
+      "detail": {
+        "spent": 168.0,
+        "unallocated": 23.0,
+        "issues": []
+      }
+    },
+    {
+      "ts": "2026-12-13T11:21:59.768933+00:00",
+      "module": "decision_engine",
+      "action": "decide",
+      "detail": {
+        "n_alloc": 2,
+        "unallocated": 23,
+        "llm": false
+      }
+    }
+  ],
+  "model_calls": [],
+  "errors": [],
+  "fallbacks": [],
+  "finished_at": "2026-12-13T11:21:59.768943+00:00",
+  "result_summary": {
+    "n_allocations": 2,
+    "unallocated_budget_usd": 23,
+    "n_metrics": 20,
+    "n_creatives": 5,
+    "n_comparisons": 1,
+    "n_evidence": 70
+  }
+}

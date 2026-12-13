@@ -1,0 +1,79 @@
+{
+  "case_id": "case_492",
+  "started_at": "2026-12-13T11:24:35.332190+00:00",
+  "request": {
+    "campaign_id": "campaign_26",
+    "as_of": "2026-06-18",
+    "budget_usd": "155",
+    "objective": "net_value",
+    "success_event": "retained_eligible_coastal_collection_order",
+    "secondary_metric": "coastal_collection_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "8"
+  },
+  "steps": [
+    {
+      "ts": "2026-12-13T11:24:35.332334+00:00",
+      "module": "evidence_retriever",
+      "action": "retrieve",
+      "detail": {
+        "n_scopes": 2,
+        "n_pairs": 2,
+        "n_comparisons": 0
+      }
+    },
+    {
+      "ts": "2026-12-13T11:24:35.332709+00:00",
+      "module": "creative_analyzer",
+      "action": "analyze",
+      "detail": {
+        "n_inspections": 2,
+        "n_visual_assets": 0,
+        "visual_statuses": [],
+        "n_recommendations": 0
+      }
+    },
+    {
+      "ts": "2026-12-13T11:24:35.332725+00:00",
+      "module": "comparison_engine",
+      "action": "compare",
+      "detail": {
+        "n": 0,
+        "analyzed": 0,
+        "proposed": 0
+      }
+    },
+    {
+      "ts": "2026-12-13T11:24:35.332755+00:00",
+      "module": "budget_validator",
+      "action": "validate",
+      "detail": {
+        "spent": 77.0,
+        "unallocated": 78.0,
+        "issues": []
+      }
+    },
+    {
+      "ts": "2026-12-13T11:24:35.332787+00:00",
+      "module": "decision_engine",
+      "action": "decide",
+      "detail": {
+        "n_alloc": 1,
+        "unallocated": 78,
+        "llm": false
+      }
+    }
+  ],
+  "model_calls": [],
+  "errors": [],
+  "fallbacks": [],
+  "finished_at": "2026-12-13T11:24:35.332793+00:00",
+  "result_summary": {
+    "n_allocations": 1,
+    "unallocated_budget_usd": 78,
+    "n_metrics": 2,
+    "n_creatives": 0,
+    "n_comparisons": 0,
+    "n_evidence": 11
+  }
+}

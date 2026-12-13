@@ -1,0 +1,116 @@
+{
+  "case_id": "case_18",
+  "started_at": "2026-12-13T11:21:59.736211+00:00",
+  "request": {
+    "campaign_id": "campaign_17",
+    "as_of": "2026-04-13",
+    "budget_usd": "200.0",
+    "objective": "cost_per_outcome",
+    "success_event": "attended_eligible_kangoo_e_tech_test_drive",
+    "secondary_metric": "dealer_no_show_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "18"
+  },
+  "steps": [
+    {
+      "ts": "2026-12-13T11:21:59.737188+00:00",
+      "module": "evidence_retriever",
+      "action": "retrieve",
+      "detail": {
+        "n_scopes": 4,
+        "n_pairs": 16,
+        "n_comparisons": 0
+      }
+    },
+    {
+      "ts": "2026-12-13T11:21:59.743346+00:00",
+      "module": "creative_analyzer",
+      "action": "visual_asset",
+      "detail": {
+        "ad_id": "ad_79",
+        "media_path": "media/renault/discover-kangoo-28046608111677272.jpg",
+        "media_kind": "image",
+        "analysis_status": "unavailable",
+        "frame_labels": [
+          "image"
+        ],
+        "observations": [],
+        "unavailable_reason": "Vision model credentials are not configured; semantic visual analysis was not performed."
+      }
+    },
+    {
+      "ts": "2026-12-13T11:21:59.748139+00:00",
+      "module": "creative_analyzer",
+      "action": "visual_asset",
+      "detail": {
+        "ad_id": "ad_76",
+        "media_path": "media/renault/kangoo-electric-test-drive-958576530566999.jpg",
+        "media_kind": "image",
+        "analysis_status": "unavailable",
+        "frame_labels": [
+          "image"
+        ],
+        "observations": [],
+        "unavailable_reason": "Vision model credentials are not configured; semantic visual analysis was not performed."
+      }
+    },
+    {
+      "ts": "2026-12-13T11:21:59.748192+00:00",
+      "module": "creative_analyzer",
+      "action": "analyze",
+      "detail": {
+        "n_inspections": 4,
+        "n_visual_assets": 4,
+        "visual_statuses": [
+          "unavailable",
+          "unavailable",
+          "unavailable",
+          "unavailable"
+        ],
+        "n_recommendations": 4
+      }
+    },
+    {
+      "ts": "2026-12-13T11:21:59.748210+00:00",
+      "module": "comparison_engine",
+      "action": "compare",
+      "detail": {
+        "n": 0,
+        "analyzed": 0,
+        "proposed": 0
+      }
+    },
+    {
+      "ts": "2026-12-13T11:21:59.748286+00:00",
+      "module": "budget_validator",
+      "action": "validate",
+      "detail": {
+        "spent": 146.0,
+        "unallocated": 54.0,
+        "issues": []
+      }
+    },
+    {
+      "ts": "2026-12-13T11:21:59.748438+00:00",
+      "module": "decision_engine",
+      "action": "decide",
+      "detail": {
+        "n_alloc": 2,
+        "unallocated": 54,
+        "llm": false
+      }
+    }
+  ],
+  "model_calls": [],
+  "errors": [],
+  "fallbacks": [],
+  "finished_at": "2026-12-13T11:21:59.748446+00:00",
+  "result_summary": {
+    "n_allocations": 2,
+    "unallocated_budget_usd": 54,
+    "n_metrics": 16,
+    "n_creatives": 4,
+    "n_comparisons": 0,
+    "n_evidence": 57
+  }
+}

@@ -1,0 +1,1 @@
+﻿This is a redacted snapshot of the active Codex Desktop rollout for this challenge. It was copied before the session closed, so it may not include the final assistant response and tool results. Creator user and account identifiers were redacted. See log.txt for the capture limitation.
